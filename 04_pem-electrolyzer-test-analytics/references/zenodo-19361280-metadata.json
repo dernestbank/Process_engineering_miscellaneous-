@@ -1,0 +1,152 @@
+﻿{
+    "created":  "2026-04-01T15:51:18.328062+00:00",
+    "modified":  "2026-07-15T11:40:59.203658+00:00",
+    "id":  19361280,
+    "conceptrecid":  "19361279",
+    "doi":  "10.5281/zenodo.19361280",
+    "conceptdoi":  "10.5281/zenodo.19361279",
+    "doi_url":  "https://doi.org/10.5281/zenodo.19361280",
+    "metadata":  {
+                     "title":  "Datasets: Time-Resolved Performance and Stability of Different Gas Recombination Catalysts in PEM Water Electrolysis",
+                     "doi":  "10.5281/zenodo.19361280",
+                     "publication_date":  "2026-04-01",
+                     "description":  "\u003ch1\u003eDataset Documentation\u003c/h1\u003e\n\u003cp\u003e\u003cstrong\u003eDataset: Time-Resolved Performance and Stability of Gas Recombination Catalysts in PEM Water Electrolysis\u003c/strong\u003e\u003c/p\u003e\n\u003ch3\u003e\u003cstrong\u003eOverview\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThis dataset provides \u003cstrong\u003etime-resolved electrochemical and gas analysis data under high-pressure conditions (30 bar absolute)\u003c/strong\u003e from long-term (approximately 1500 hours) single-cell polymer electrolyte membrane water electrolysis (PEMWE) experiments.\u003c/p\u003e\n\u003cp\u003eTo facilitate direct use of the dataset, an accompanying \u003cstrong\u003eJupyter Notebook\u003c/strong\u003e is provided, offering example workflows for data loading, filtering of measurement phases, and basic exploratory analysis.\u003c/p\u003e\n\u003cp\u003eA key feature of this dataset is the \u003cstrong\u003ecombined investigation of gas recombination catalysts (GRC) and hydrogen crossover\u003c/strong\u003e besides the electrochemical data, enabled by \u003cstrong\u003etime-resolved gas chromatography measurements of hydrogen in oxygen content (H₂ in O₂) \u003c/strong\u003emaking this dataset especially valuable for studying degradation mechanisms, gas crossover behavior, and gas recombination catalyst performance.\u003c/p\u003e\n\u003cp\u003eFour independent experiments are included:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eReference (no gas recombination catalyst)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ePtNano\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ePtBlack\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ePt/C\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eEach experiment is provided as a separate CSV file with identical structure, enabling direct comparison across samples.\u003c/p\u003e\n\u003cp\u003eThe dataset is suitable for:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eelectrochemical performance analysis\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003edegradation and stability studies\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ehydrogen crossover evaluation under pressure\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eanalysis of gas recombination catalyst performance\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eimpedance-based diagnostics\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003edata-driven modeling and machine learning applications\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eExperimental Setup (Short summary)\u003c/strong\u003e\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eSingle-cell PEM water electrolyzer (4 cm\u0026sup2; active area)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eMembrane electrode assembly based on Nafion N115\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCathode pressure: 30 bar absolute\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eWater temperature: 80 \u0026deg;C\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eLong-term operation: ~1500 hours\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eFurther details on materials, cell design, and experimental setup are provided in the accompanying documentation PDF file and the original publication.\u003c/p\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eFile Structure\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThe dataset consists of four CSV files:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eEach file corresponds to one sample (Reference, PtNano, PtBlack, Pt/C)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eAll files share the same column structure\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eTime is reported as elapsed time starting from the beginning of each individual experiment\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eGeneral file format:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eEncoding: UTF-8\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eDelimiter: comma (,)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eDecimal separator: dot (.)\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eData Content\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThe dataset combines multiple types of measurements:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eCell performance data (current, voltage)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eElectrochemical impedance spectroscopy (EIS)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eGas chromatography (GC) measurements of hydrogen in oxygen\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eAuxiliary measurements (temperature, pressure, water conductivity)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eMeasurement protocol identifiers\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eDue to the combination of different measurement systems, the dataset contains variables with different sampling rates.\u003c/p\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eColumn Description\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThe following columns are included in each dataset:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eelapsed_time_s\u003c/strong\u003e\u003cbr\u003eOverall measurement time in seconds. Time starts at 0 for each dataset.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eTemp_degC\u003c/strong\u003e\u003cbr\u003eCell block temperature in \u0026deg;C (measured via Pt100 sensor).\u003cbr\u003eNote: This signal may contain occasional irregularities and measurement artifacts.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eI_mA\u003c/strong\u003e\u003cbr\u003eApplied electrical current in mA.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eE_V\u003c/strong\u003e\u003cbr\u003eMeasured total cell voltage in V.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003efreq_Hz\u003c/strong\u003e\u003cbr\u003eFrequency of EIS measurement points in Hz.\u003cbr\u003eThis column contains NaN values during non-EIS operation.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eZ_magnitude_Ohm\u003c/strong\u003e\u003cbr\u003eMagnitude of the cell impedance in Ohm.\u003cbr\u003eOnly populated during EIS measurements.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eZ_phase_deg\u003c/strong\u003e\u003cbr\u003ePhase angle of the cell impedance in degrees.\u003cbr\u003eOnly populated during EIS measurements.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003econductivity_uScm\u003c/strong\u003e\u003cbr\u003eConductivity of the circulating water in \u0026micro;S/cm.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003epressure_bar_abs\u003c/strong\u003e\u003cbr\u003eCathode pressure in bar absolute.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eH2_uncorrected_vol_percent\u003c/strong\u003e\u003cbr\u003eRaw hydrogen concentration in oxygen measured by gas chromatography (in vol.%).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eH2_corrected_vol_percent\u003c/strong\u003e\u003cbr\u003eDilution-corrected hydrogen concentration in oxygen (in vol.%).\u003cbr\u003eThis is the physically meaningful value and should be used for analysis.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003emeasurement_type\u003c/strong\u003e\u003cbr\u003eIdentifier of the current step in the experimental protocol. Possible values include:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003epressure_build_up\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003econditioning\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ePOL_GEIS\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eH2_char\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCV_cycles\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eOCV\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCstC_12A\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eGEIS_12A\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCstC_1A\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eGEIS_1A\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003emeasurement_type_counter\u003c/strong\u003e\u003cbr\u003eCounter for each measurement type, enabling identification of repeated sequences\u003cbr\u003e(e.g., multiple polarization curves across the experiment).\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eMeasurement Protocol\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThe experimental procedure consists of repeated sequences of conditioning, characterization, and stress phases.\u003c/p\u003e\n\u003cp\u003eGeneral structure:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003ePressure build-up phase (ID: pressure_build_up)\u003c/strong\u003e\u003cbr\u003eStepwise current holds are applied to reach the target cathode pressure (30 bar absolute).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eConditioning phase (ID: conditioning)\u003c/strong\u003e\u003cbr\u003eLong-term operation at defined current and voltage to stabilize the system.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eCharacterization phase\u003c/strong\u003e\u003cbr\u003eRepeated characterization including:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003epolarization curves with galvanostatic EIS measurements (ID: POL_GEIS)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ehydrogen crossover measurements under diferent constant currents (ID: H2_char)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003eanother polarization curves with galvanostatic EIS measurements (ID: POL_GEIS)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eStress phase\u003c/strong\u003e\u003cbr\u003eAccelerated degradation protocol including:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003evoltage cycling (ID: CV_cycles)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eopen circuit voltage (OCV) measurements (ID: OCV)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003elong constant-current holds at 12A high followed by a GEIS (ID: CstC_12A, GEIS_12A)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003elong constant-current holds at 1A high followed by a GEIS (ID: CstC_1A, GEIS_1A)\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eThese characterization and stress phases are repeated multiple times over the total duration of approximately 1500 hours.\u003c/p\u003e\n\u003cp\u003eA detailed schematic of the protocol is provided in the accompanying PDF documentation.\u003c/p\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eSampling Rates and Data Density\u003c/strong\u003e\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eElectrical signals (current, voltage, temperature, pressure, conductivity) are recorded continuously with high temporal resolution (every second).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eGas chromatography (GC) measurements are performed at significantly lower frequency (typically every 1.5 minutes).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eEIS data are recorded only during dedicated measurement steps.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eAs a result:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eMany columns (especially gas analysis and EIS data) contain NaN values outside their respective measurement phases.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eThis is expected behavior and reflects the experimental design.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eMissing Data and Known Issues\u003c/strong\u003e\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eNaN values indicate:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eparameters not measured at a given time (e.g., EIS outside EIS phases)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003elower sampling rates (e.g., gas chromatography)\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003etemporary measurement interruptions\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eBetween approximately 300 h and 500 h:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003epressure and conductivity data are partially unavailable due to a temporary connection error for the PtBlack and PtNano dataset\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eTemperature measurements:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003erepresent the cell block temperature, not the exact reaction temperature\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003emay show deviations due to self-heating at high current densities\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eData Usage Notes\u003c/strong\u003e\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eFor hydrogen crossover analysis, use \u003cstrong\u003eH2_corrected_vol_percent\u003c/strong\u003e only.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eEIS data should be filtered using:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003efreq_Hz not NaN \u0026rarr; EIS data\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eConstant-current segments can be isolated using:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003efreq_Hz = NaN\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eThe measurement_type and measurement_type_counter columns are essential for:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eextracting specific protocol steps\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ecomparing repeated measurements across time\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eAdditional Files\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThe dataset is accompanied by:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eDetailed dataset documentation (PDF)\u003c/strong\u003e\u003cbr\u003eIncludes full experimental description, protocol diagrams, and extended explanations.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003cstrong\u003eJupyter Notebook\u003c/strong\u003e\u003cbr\u003eProvides example code for:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eloading the dataset\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003efiltering specific measurement phases\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ebasic exploratory analysis\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3\u003e\u003cstrong\u003e---------------------------------------------------------\u003c/strong\u003e\u003c/h3\u003e\n\u003ch3\u003e\u003cstrong\u003eLicense\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThis dataset is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).\u003c/p\u003e\n\u003ch3\u003e\u003cstrong\u003eCitation\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eIf you use this dataset, please cite the original publication linked to this dataset: \u003ca href=\"https://doi.org/10.1039/d6ey00106h\" rel=\"noopener\"\u003ehttps://doi.org/10.1039/d6ey00106h\u003c/a\u003e\u003c/p\u003e\n\u003ch3\u003e\u003cstrong\u003eNotes\u003c/strong\u003e\u003c/h3\u003e\n\u003cp\u003eThis dataset is designed to support both classical electrochemical analysis and modern data-driven approaches. Users are encouraged to consult the accompanying documentation and notebook for correct interpretation of the measurement protocol and data structure.\u003c/p\u003e",
+                     "access_right":  "open",
+                     "creators":  [
+                                      {
+                                          "name":  "Brundiers, Steffen",
+                                          "affiliation":  "Leibniz University Hannover",
+                                          "orcid":  "0009-0001-4385-2903"
+                                      }
+                                  ],
+                     "keywords":  [
+                                      "proton exchange membrane (PEM)",
+                                      "water electrolysis",
+                                      "gas crossover",
+                                      "gas recombination catalyst (GRC)",
+                                      "degradation",
+                                      "AST protocol",
+                                      "electrochemical data",
+                                      "operational data"
+                                  ],
+                     "related_identifiers":  [
+                                                 {
+                                                     "identifier":  "10.1039/d6ey00106h",
+                                                     "relation":  "isPublishedIn",
+                                                     "resource_type":  "publication",
+                                                     "scheme":  "doi"
+                                                 }
+                                             ],
+                     "version":  "Version v1",
+                     "language":  "eng",
+                     "custom":  {
+                                    "code:programmingLanguage":  [
+                                                                     {
+                                                                         "id":  "python",
+                                                                         "title":  {
+                                                                                       "en":  "Python"
+                                                                                   }
+                                                                     }
+                                                                 ],
+                                    "code:developmentStatus":  {
+                                                                   "id":  "active",
+                                                                   "title":  {
+                                                                                 "en":  "Active"
+                                                                             }
+                                                               }
+                                },
+                     "resource_type":  {
+                                           "title":  "Dataset",
+                                           "type":  "dataset"
+                                       },
+                     "journal":  {
+                                     "pages":  "https://doi.org/10.1039/d6ey00106h",
+                                     "title":  "EES Catalysis"
+                                 },
+                     "license":  {
+                                     "id":  "cc-by-4.0"
+                                 },
+                     "relations":  {
+                                       "version":  [
+                                                       {
+                                                           "index":  0,
+                                                           "is_last":  true,
+                                                           "parent":  {
+                                                                          "pid_type":  "recid",
+                                                                          "pid_value":  "19361279"
+                                                                      }
+                                                       }
+                                                   ]
+                                   }
+                 },
+    "title":  "Datasets: Time-Resolved Performance and Stability of Different Gas Recombination Catalysts in PEM Water Electrolysis",
+    "links":  {
+                  "self":  "https://zenodo.org/api/records/19361280",
+                  "self_html":  "https://zenodo.org/records/19361280",
+                  "preview_html":  "https://zenodo.org/records/19361280?preview=1",
+                  "doi":  "https://doi.org/10.5281/zenodo.19361280",
+                  "self_doi":  "https://doi.org/10.5281/zenodo.19361280",
+                  "self_doi_html":  "https://zenodo.org/doi/10.5281/zenodo.19361280",
+                  "reserve_doi":  "https://zenodo.org/api/records/19361280/draft/pids/doi",
+                  "parent":  "https://zenodo.org/api/records/19361279",
+                  "parent_html":  "https://zenodo.org/records/19361279",
+                  "parent_doi":  "https://doi.org/10.5281/zenodo.19361279",
+                  "parent_doi_html":  "https://zenodo.org/doi/10.5281/zenodo.19361279",
+                  "self_iiif_manifest":  "https://zenodo.org/api/iiif/record:19361280/manifest",
+                  "self_iiif_sequence":  "https://zenodo.org/api/iiif/record:19361280/sequence/default",
+                  "files":  "https://zenodo.org/api/records/19361280/files",
+                  "media_files":  "https://zenodo.org/api/records/19361280/media-files",
+                  "archive":  "https://zenodo.org/api/records/19361280/files-archive",
+                  "archive_media":  "https://zenodo.org/api/records/19361280/media-files-archive",
+                  "latest":  "https://zenodo.org/api/records/19361280/versions/latest",
+                  "latest_html":  "https://zenodo.org/records/19361280/latest",
+                  "versions":  "https://zenodo.org/api/records/19361280/versions",
+                  "draft":  "https://zenodo.org/api/records/19361280/draft",
+                  "access_links":  "https://zenodo.org/api/records/19361280/access/links",
+                  "access_grants":  "https://zenodo.org/api/records/19361280/access/grants",
+                  "access_users":  "https://zenodo.org/api/records/19361280/access/users",
+                  "access_request":  "https://zenodo.org/api/records/19361280/access/request",
+                  "access":  "https://zenodo.org/api/records/19361280/access",
+                  "communities":  "https://zenodo.org/api/records/19361280/communities",
+                  "communities-suggestions":  "https://zenodo.org/api/records/19361280/communities-suggestions",
+                  "request_deletion":  "https://zenodo.org/api/records/19361280/request-deletion",
+                  "file_modification":  "https://zenodo.org/api/records/19361280/file-modification",
+                  "quota_increase":  "https://zenodo.org/api/records/19361280/quota-increase",
+                  "requests":  "https://zenodo.org/api/records/19361280/requests"
+              },
+    "updated":  "2026-07-15T11:40:59.203658+00:00",
+    "recid":  "19361280",
+    "revision":  6,
+    "files":  [
+                  {
+                      "id":  "61d4f0be-8368-4fb8-aff0-b8c7b7fc96f1",
+                      "key":  "pem_water_electrolysis_degradation_data.zip",
+                      "size":  199357168,
+                      "checksum":  "md5:b161b3a2eb0d655266bd13618da386a7",
+                      "links":  {
+                                    "self":  "https://zenodo.org/api/records/19361280/files/pem_water_electrolysis_degradation_data.zip/content"
+                                }
+                  }
+              ],
+    "swh":  {
+
+            },
+    "owners":  [
+                   {
+                       "id":  "1594474"
+                   }
+               ],
+    "status":  "published",
+    "stats":  {
+                  "downloads":  207,
+                  "unique_downloads":  73,
+                  "views":  192,
+                  "unique_views":  168,
+                  "version_downloads":  207,
+                  "version_unique_downloads":  73,
+                  "version_unique_views":  168,
+                  "version_views":  192
+              },
+    "state":  "done",
+    "submitted":  true
+}
