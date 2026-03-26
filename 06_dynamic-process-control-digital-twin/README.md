@@ -1,0 +1,37 @@
+---
+title: "Dynamic Process Control Digital Twin"
+type: portfolio-project
+track: Process Engineering
+status: planned
+created: 2026-08-26
+updated: 2026-08-26
+tags: [portfolio, evidence-building, career]
+---
+# Dynamic Process Control Digital Twin
+
+## Start here
+1. Read About.md.
+2. Read AGENTS.md completely.
+3. Read SOURCE_SPEC.md.
+4. Execute PLAN.md from the first unchecked item.
+5. Update STATUS.md after meaningful work.
+6. Add only validated claims to EVIDENCE.md.
+
+## Target roles
+Johnson Matthey, Ecoservices, Evonik, Fluor, CRB and plant/process-engineering roles.
+
+## Gap being closed
+dynamic behavior, PID loops, disturbances, control narratives and process-control troubleshooting.
+
+## Workspace map
+- src/ reusable implementation where applicable
+- notebooks/ exploratory and reproducible analysis
+- data/ public or clearly labeled synthetic inputs
+- docs/ model/design/goal-scope documentation
+- figures/ recruiter-readable visuals
+- reports/ technical memo and one-page summary
+- tests/ validation, reconciliation and regression checks
+- references/ sources and licensing
+- artifacts/ exported engineering or sustainability deliverables
+- decisions/ scope and design decisions
+- prompts/ reusable agent prompts
