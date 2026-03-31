@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600">
+<text x="50" y="45" font-family="Arial" font-size="30" font-weight="bold">DWSIM Water Electrolyzer — Product Purity Sweep</text>
+<text x="50" y="78" font-family="Arial" font-size="16">Real DWSIM 9.0.3 Automation3 runs; source sample reloaded for every scenario; energy stream fixed at 0.60787 kW</text>
+<line x1="100" y1="470" x2="880" y2="470" stroke="black" stroke-width="2"/>
+<line x1="100" y1="150" x2="100" y2="470" stroke="black" stroke-width="2"/>
+<polyline points="120.0,218.7 470.0,301.8 820.0,441.3" fill="none" stroke="black" stroke-width="3"/>
+<circle cx="120.0" cy="218.7" r="7" fill="none" stroke="black" stroke-width="2"/><text x="85.0" y="520" font-size="16">288.15 K</text><text x="75.0" y="200.7" font-size="15">98.32% H2</text>
+<circle cx="470.0" cy="301.8" r="7" fill="none" stroke="black" stroke-width="2"/><text x="435.0" y="520" font-size="16">298.15 K</text><text x="425.0" y="283.8" font-size="15">96.87% H2</text>
+<circle cx="820.0" cy="441.3" r="7" fill="none" stroke="black" stroke-width="2"/><text x="785.0" y="520" font-size="16">308.15 K</text><text x="775.0" y="423.3" font-size="15">94.44% H2</text>
+<text x="350" y="565" font-family="Arial" font-size="18">Water Feed Temperature</text>
+<text x="20" y="315" font-family="Arial" font-size="18" transform="rotate(-90 20 315)">H2-rich Hydrogen Mole Fraction (%)</text>
+<text x="50" y="590" font-family="Arial" font-size="13">One deliberately invalid -1 K scenario is retained in CSV/JSON as a validation failure and is excluded from the plot.</text>
+</svg>
