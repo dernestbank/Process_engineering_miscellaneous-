@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dwsim_dir_exists": true,
+  "dwsim_exe_exists": true,
+  "automation_dll_exists": true,
+  "interfaces_dll_exists": true,
+  "sample_exists": true,
+  "sample_path": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+  "pythonnet_import": false,
+  "pythonnet_error": "ModuleNotFoundError: No module named 'clr'"
+}

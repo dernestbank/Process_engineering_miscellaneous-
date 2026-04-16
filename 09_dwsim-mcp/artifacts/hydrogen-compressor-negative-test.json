@@ -1,0 +1,76 @@
+{
+  "purpose": "negative test: compressor added/connected but no MCP tool exists to set compressor discharge-pressure/specification",
+  "steps": {
+    "compounds": {
+      "added": [
+        "Hydrogen"
+      ]
+    },
+    "pp": {
+      "property_package": "Peng-Robinson (PR)"
+    },
+    "feed": {
+      "stream": "H2-FEED",
+      "type": "MaterialStream"
+    },
+    "out": {
+      "stream": "H2-OUT",
+      "type": "MaterialStream"
+    },
+    "comp": {
+      "unitop": "K-101",
+      "type": "Compressor"
+    },
+    "connect": {
+      "unitop": "K-101",
+      "connections": [
+        "feed:H2-FEED->port0",
+        "product:H2-OUT->port0"
+      ]
+    },
+    "solve": {
+      "ok": true,
+      "error_count": 0,
+      "errors": [],
+      "objects": [
+        {
+          "name": "H2-FEED",
+          "type": "MaterialStream",
+          "calculated": true,
+          "error": ""
+        },
+        {
+          "name": "H2-OUT",
+          "type": "MaterialStream",
+          "calculated": true,
+          "error": ""
+        },
+        {
+          "name": "K-101",
+          "type": "Compressor",
+          "calculated": true,
+          "error": ""
+        }
+      ]
+    },
+    "diag": {
+      "unsolved": [],
+      "warnings": [],
+      "unsolved_count": 0,
+      "warning_count": 0
+    },
+    "comp_results": {
+      "name": "K-101",
+      "type": "Compressor",
+      "calculated": true,
+      "error": "",
+      "properties": {}
+    },
+    "save": {
+      "saved": "/workspace/hydrogen-compressor-negative-test.dwxmz"
+    },
+    "close": {
+      "closed": true
+    }
+  }
+}

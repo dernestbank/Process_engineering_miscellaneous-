@@ -1,0 +1,92 @@
+{
+  "success": true,
+  "dwsim_dir": "C:\\Users\\derne\\AppData\\Local\\DWSIM",
+  "sample": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+  "automation_class": "DWSIM.Automation.Automation3",
+  "automation_instantiated": true,
+  "dwsim_version": "DWSIM version 9.0.3.0 (7/12/2025 1:13:10 PM)",
+  "flowsheet_loaded": true,
+  "object_count": 6,
+  "objects": [
+    {
+      "name": "af45c804-9272-4d67-a602-912afd49c4ce",
+      "tag": "4",
+      "object_type": "External"
+    },
+    {
+      "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+      "tag": "3",
+      "object_type": "EnergyStream"
+    },
+    {
+      "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+      "tag": "H2-rich",
+      "object_type": "MaterialStream"
+    },
+    {
+      "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+      "tag": "Water Feed",
+      "object_type": "MaterialStream"
+    },
+    {
+      "name": "ce2e17de-018d-4f02-9a34-1c5571ef0aa3",
+      "tag": "Solar Panel",
+      "object_type": "External"
+    },
+    {
+      "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+      "tag": "O2+H2O",
+      "object_type": "MaterialStream"
+    }
+  ],
+  "solve_error_count": 0,
+  "solve_errors": [],
+  "material_stream_count": 3,
+  "material_streams": [
+    {
+      "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+      "tag": "H2-rich",
+      "temperature_K": 298.15,
+      "pressure_Pa": 101325.0,
+      "mass_flow_kg_s": 5.1156675909819885e-06,
+      "molar_flow_kmol_s": 0.002032448943888724,
+      "molar_weight_kg_kmol": 2.51699685070272,
+      "specific_enthalpy_kj_kg": 0.0
+    },
+    {
+      "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+      "tag": "Water Feed",
+      "temperature_K": 298.15,
+      "pressure_Pa": 101325.0,
+      "mass_flow_kg_s": 0.01,
+      "molar_flow_kmol_s": 0.5550843506179198,
+      "molar_weight_kg_kmol": 18.01528,
+      "specific_enthalpy_kj_kg": -2440.9493529229826
+    },
+    {
+      "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+      "tag": "O2+H2O",
+      "temperature_K": 298.1609227765604,
+      "pressure_Pa": 101325.0,
+      "mass_flow_kg_s": 0.009994884332409016,
+      "molar_flow_kmol_s": 0.5540362970019458,
+      "molar_weight_kg_kmol": 18.040125505304058,
+      "specific_enthalpy_kj_kg": -2433.0732234365923
+    }
+  ],
+  "energy_stream_count": 1,
+  "energy_streams": [
+    {
+      "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+      "tag": "3",
+      "energy_flow_kw": 0.6078701725624319
+    }
+  ],
+  "mass_balance": {
+    "inlet_kg_s": 0.01,
+    "outlet_kg_s": 0.009999999999999998,
+    "absolute_error_kg_s": -1.734723475976807e-18,
+    "relative_error": -1.734723475976807e-16
+  },
+  "resources_released": true
+}

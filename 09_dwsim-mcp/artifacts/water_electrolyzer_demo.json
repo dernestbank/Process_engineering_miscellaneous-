@@ -1,0 +1,600 @@
+{
+  "environment": {
+    "dwsim_home": "C:\\Users\\derne\\AppData\\Local\\DWSIM",
+    "bootstrapped": true,
+    "version": "DWSIM version 9.0.3.0 (7/12/2025 1:13:10 PM)"
+  },
+  "baseline": {
+    "dwsim_version": "DWSIM version 9.0.3.0 (7/12/2025 1:13:10 PM)",
+    "flowsheet": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+    "solve_error_count": 0,
+    "solve_errors": [],
+    "object_count": 6,
+    "objects": [
+      {
+        "name": "af45c804-9272-4d67-a602-912afd49c4ce",
+        "tag": "4",
+        "object_type": "External"
+      },
+      {
+        "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+        "tag": "3",
+        "object_type": "EnergyStream"
+      },
+      {
+        "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+        "tag": "H2-rich",
+        "object_type": "MaterialStream"
+      },
+      {
+        "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+        "tag": "Water Feed",
+        "object_type": "MaterialStream"
+      },
+      {
+        "name": "ce2e17de-018d-4f02-9a34-1c5571ef0aa3",
+        "tag": "Solar Panel",
+        "object_type": "External"
+      },
+      {
+        "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+        "tag": "O2+H2O",
+        "object_type": "MaterialStream"
+      }
+    ],
+    "material_stream_count": 3,
+    "material_streams": [
+      {
+        "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+        "tag": "H2-rich",
+        "temperature_K": 298.15,
+        "pressure_Pa": 101325.0,
+        "mass_flow_kg_s": 5.1156675909819885e-06,
+        "molar_flow_kmol_s": 0.002032448943888724,
+        "molar_weight_kg_kmol": 2.51699685070272,
+        "specific_enthalpy_kj_kg": 0.0,
+        "composition": [
+          {
+            "name": "Hydrogen",
+            "mole_fraction": 0.968679022294416,
+            "mass_fraction": 0.775821657034526
+          },
+          {
+            "name": "Water",
+            "mole_fraction": 0.03132097770558395,
+            "mass_fraction": 0.22417834296547406
+          },
+          {
+            "name": "Oxygen",
+            "mole_fraction": 0.0,
+            "mass_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+        "tag": "Water Feed",
+        "temperature_K": 298.15,
+        "pressure_Pa": 101325.0,
+        "mass_flow_kg_s": 0.01,
+        "molar_flow_kmol_s": 0.5550843506179198,
+        "molar_weight_kg_kmol": 18.01528,
+        "specific_enthalpy_kj_kg": -2440.9493529229826,
+        "composition": [
+          {
+            "name": "Hydrogen",
+            "mole_fraction": 0.0,
+            "mass_fraction": 0.0
+          },
+          {
+            "name": "Water",
+            "mole_fraction": 1.0,
+            "mass_fraction": 1.0
+          },
+          {
+            "name": "Oxygen",
+            "mole_fraction": 0.0,
+            "mass_fraction": 0.0
+          }
+        ]
+      },
+      {
+        "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+        "tag": "O2+H2O",
+        "temperature_K": 298.1609227765604,
+        "pressure_Pa": 101325.0,
+        "mass_flow_kg_s": 0.009994884332409016,
+        "molar_flow_kmol_s": 0.5540362970019458,
+        "molar_weight_kg_kmol": 18.040125505304058,
+        "specific_enthalpy_kj_kg": -2433.0732234365923,
+        "composition": [
+          {
+            "name": "Hydrogen",
+            "mole_fraction": 0.0,
+            "mass_fraction": 0.0
+          },
+          {
+            "name": "Water",
+            "mole_fraction": 0.998223229537051,
+            "mass_fraction": 0.9968484408452093
+          },
+          {
+            "name": "Oxygen",
+            "mole_fraction": 0.0017767704629490489,
+            "mass_fraction": 0.0031515591547906898
+          }
+        ]
+      }
+    ],
+    "energy_stream_count": 1,
+    "energy_streams": [
+      {
+        "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+        "tag": "3",
+        "energy_flow_kw": 0.6078701725624319
+      }
+    ],
+    "mass_balance": {
+      "inlet_kg_s": 0.01,
+      "outlet_kg_s": 0.009999999999999998,
+      "absolute_error_kg_s": -1.734723475976807e-18,
+      "relative_error": -1.734723475976807e-16
+    },
+    "success": true
+  },
+  "sweep": {
+    "flowsheet": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+    "stream_tag": "Water Feed",
+    "property_name": "temperature_K",
+    "scenario_count": 4,
+    "success_count": 3,
+    "failure_count": 1,
+    "scenarios": [
+      {
+        "requested_value": 288.15,
+        "result": {
+          "dwsim_version": "DWSIM version 9.0.3.0 (7/12/2025 1:13:10 PM)",
+          "flowsheet": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+          "changed_stream": "Water Feed",
+          "changed_property": "temperature_K",
+          "before": 298.15,
+          "requested_value": 288.15,
+          "solve_error_count": 0,
+          "solve_errors": [],
+          "object_count": 6,
+          "objects": [
+            {
+              "name": "af45c804-9272-4d67-a602-912afd49c4ce",
+              "tag": "4",
+              "object_type": "External"
+            },
+            {
+              "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+              "tag": "3",
+              "object_type": "EnergyStream"
+            },
+            {
+              "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+              "tag": "H2-rich",
+              "object_type": "MaterialStream"
+            },
+            {
+              "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+              "tag": "Water Feed",
+              "object_type": "MaterialStream"
+            },
+            {
+              "name": "ce2e17de-018d-4f02-9a34-1c5571ef0aa3",
+              "tag": "Solar Panel",
+              "object_type": "External"
+            },
+            {
+              "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+              "tag": "O2+H2O",
+              "object_type": "MaterialStream"
+            }
+          ],
+          "material_stream_count": 3,
+          "material_streams": [
+            {
+              "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+              "tag": "H2-rich",
+              "temperature_K": 288.15,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 4.576424143181048e-06,
+              "molar_flow_kmol_s": 0.002002516383983969,
+              "molar_weight_kg_kmol": 2.285336679281664,
+              "specific_enthalpy_kj_kg": -125.76686902615972,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.9831583259821204,
+                  "mass_fraction": 0.8672372977463455
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 0.016841674017879654,
+                  "mass_fraction": 0.13276270225365447
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                }
+              ]
+            },
+            {
+              "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+              "tag": "Water Feed",
+              "temperature_K": 288.15,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 0.01,
+              "molar_flow_kmol_s": 0.5550843506179198,
+              "molar_weight_kg_kmol": 18.01528,
+              "specific_enthalpy_kj_kg": -2482.260213115516,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 1.0,
+                  "mass_fraction": 1.0
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                }
+              ]
+            },
+            {
+              "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+              "tag": "O2+H2O",
+              "temperature_K": 288.160821213791,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 0.009995423575856817,
+              "molar_flow_kmol_s": 0.5540662295618506,
+              "molar_weight_kg_kmol": 18.04012416306456,
+              "specific_enthalpy_kj_kg": -2474.348362303395,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 0.9982233255242913,
+                  "mass_fraction": 0.9968486108687818
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0017766744757087484,
+                  "mass_fraction": 0.003151389131218234
+                }
+              ]
+            }
+          ],
+          "energy_stream_count": 1,
+          "energy_streams": [
+            {
+              "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+              "tag": "3",
+              "energy_flow_kw": 0.6078701725624319
+            }
+          ],
+          "mass_balance": {
+            "inlet_kg_s": 0.01,
+            "outlet_kg_s": 0.009999999999999998,
+            "absolute_error_kg_s": -1.734723475976807e-18,
+            "relative_error": -1.734723475976807e-16
+          },
+          "after": 288.15,
+          "success": true
+        }
+      },
+      {
+        "requested_value": 298.15,
+        "result": {
+          "dwsim_version": "DWSIM version 9.0.3.0 (7/12/2025 1:13:10 PM)",
+          "flowsheet": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+          "changed_stream": "Water Feed",
+          "changed_property": "temperature_K",
+          "before": 298.15,
+          "requested_value": 298.15,
+          "solve_error_count": 0,
+          "solve_errors": [],
+          "object_count": 6,
+          "objects": [
+            {
+              "name": "af45c804-9272-4d67-a602-912afd49c4ce",
+              "tag": "4",
+              "object_type": "External"
+            },
+            {
+              "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+              "tag": "3",
+              "object_type": "EnergyStream"
+            },
+            {
+              "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+              "tag": "H2-rich",
+              "object_type": "MaterialStream"
+            },
+            {
+              "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+              "tag": "Water Feed",
+              "object_type": "MaterialStream"
+            },
+            {
+              "name": "ce2e17de-018d-4f02-9a34-1c5571ef0aa3",
+              "tag": "Solar Panel",
+              "object_type": "External"
+            },
+            {
+              "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+              "tag": "O2+H2O",
+              "object_type": "MaterialStream"
+            }
+          ],
+          "material_stream_count": 3,
+          "material_streams": [
+            {
+              "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+              "tag": "H2-rich",
+              "temperature_K": 298.15,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 5.1156675909819885e-06,
+              "molar_flow_kmol_s": 0.002032448943888724,
+              "molar_weight_kg_kmol": 2.51699685070272,
+              "specific_enthalpy_kj_kg": 0.0,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.968679022294416,
+                  "mass_fraction": 0.775821657034526
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 0.03132097770558395,
+                  "mass_fraction": 0.22417834296547406
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                }
+              ]
+            },
+            {
+              "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+              "tag": "Water Feed",
+              "temperature_K": 298.15,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 0.01,
+              "molar_flow_kmol_s": 0.5550843506179198,
+              "molar_weight_kg_kmol": 18.01528,
+              "specific_enthalpy_kj_kg": -2440.9493529229826,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 1.0,
+                  "mass_fraction": 1.0
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                }
+              ]
+            },
+            {
+              "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+              "tag": "O2+H2O",
+              "temperature_K": 298.1609227765604,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 0.009994884332409016,
+              "molar_flow_kmol_s": 0.5540362970019458,
+              "molar_weight_kg_kmol": 18.040125505304058,
+              "specific_enthalpy_kj_kg": -2433.0732234365923,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 0.998223229537051,
+                  "mass_fraction": 0.9968484408452093
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0017767704629490489,
+                  "mass_fraction": 0.0031515591547906898
+                }
+              ]
+            }
+          ],
+          "energy_stream_count": 1,
+          "energy_streams": [
+            {
+              "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+              "tag": "3",
+              "energy_flow_kw": 0.6078701725624319
+            }
+          ],
+          "mass_balance": {
+            "inlet_kg_s": 0.01,
+            "outlet_kg_s": 0.009999999999999998,
+            "absolute_error_kg_s": -1.734723475976807e-18,
+            "relative_error": -1.734723475976807e-16
+          },
+          "after": 298.15,
+          "success": true
+        }
+      },
+      {
+        "requested_value": 308.15,
+        "result": {
+          "dwsim_version": "DWSIM version 9.0.3.0 (7/12/2025 1:13:10 PM)",
+          "flowsheet": "C:\\Users\\derne\\AppData\\Local\\DWSIM\\samples\\Water Electrolyzer.dwxmz",
+          "changed_stream": "Water Feed",
+          "changed_property": "temperature_K",
+          "before": 298.15,
+          "requested_value": 308.15,
+          "solve_error_count": 0,
+          "solve_errors": [],
+          "object_count": 6,
+          "objects": [
+            {
+              "name": "af45c804-9272-4d67-a602-912afd49c4ce",
+              "tag": "4",
+              "object_type": "External"
+            },
+            {
+              "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+              "tag": "3",
+              "object_type": "EnergyStream"
+            },
+            {
+              "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+              "tag": "H2-rich",
+              "object_type": "MaterialStream"
+            },
+            {
+              "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+              "tag": "Water Feed",
+              "object_type": "MaterialStream"
+            },
+            {
+              "name": "ce2e17de-018d-4f02-9a34-1c5571ef0aa3",
+              "tag": "Solar Panel",
+              "object_type": "External"
+            },
+            {
+              "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+              "tag": "O2+H2O",
+              "object_type": "MaterialStream"
+            }
+          ],
+          "material_stream_count": 3,
+          "material_streams": [
+            {
+              "name": "MAT-cb3980bb-7746-4085-aa24-5de2043b74e0",
+              "tag": "H2-rich",
+              "temperature_K": 308.15,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 6.05843468854438e-06,
+              "molar_flow_kmol_s": 0.0020847804701021604,
+              "molar_weight_kg_kmol": 2.9060300474934415,
+              "specific_enthalpy_kj_kg": 99.83439868805613,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.9443635356642474,
+                  "mass_fraction": 0.6550942465019848
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 0.055636464335752686,
+                  "mass_fraction": 0.3449057534980153
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                }
+              ]
+            },
+            {
+              "name": "MAT-520c1b51-564a-45c7-a8ab-5e7fb58ad783",
+              "tag": "Water Feed",
+              "temperature_K": 308.15,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 0.01,
+              "molar_flow_kmol_s": 0.5550843506179198,
+              "molar_weight_kg_kmol": 18.01528,
+              "specific_enthalpy_kj_kg": -2399.466676919873,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 1.0,
+                  "mass_fraction": 1.0
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                }
+              ]
+            },
+            {
+              "name": "MAT-0fd0d8aa-a7b8-4a72-aa9c-738974645f05",
+              "tag": "O2+H2O",
+              "temperature_K": 308.16100002055634,
+              "pressure_Pa": 101325.0,
+              "mass_flow_kg_s": 0.009993941565311455,
+              "molar_flow_kmol_s": 0.5539839654757324,
+              "molar_weight_kg_kmol": 18.040127852309194,
+              "specific_enthalpy_kj_kg": -2391.5791176677576,
+              "composition": [
+                {
+                  "name": "Hydrogen",
+                  "mole_fraction": 0.0,
+                  "mass_fraction": 0.0
+                },
+                {
+                  "name": "Water",
+                  "mole_fraction": 0.9982230616962544,
+                  "mass_fraction": 0.9968481435464651
+                },
+                {
+                  "name": "Oxygen",
+                  "mole_fraction": 0.001776938303745627,
+                  "mass_fraction": 0.0031518564535349077
+                }
+              ]
+            }
+          ],
+          "energy_stream_count": 1,
+          "energy_streams": [
+            {
+              "name": "EN-4aa9202b-3e97-4813-a070-52b9ec05fd19",
+              "tag": "3",
+              "energy_flow_kw": 0.6078701725624319
+            }
+          ],
+          "mass_balance": {
+            "inlet_kg_s": 0.01,
+            "outlet_kg_s": 0.009999999999999998,
+            "absolute_error_kg_s": -1.734723475976807e-18,
+            "relative_error": -1.734723475976807e-16
+          },
+          "after": 308.15,
+          "success": true
+        }
+      },
+      {
+        "requested_value": -1.0,
+        "result": {
+          "success": false,
+          "validation_or_runtime_error": "ValueError: temperature_K must be between 1.0 and 5000.0"
+        }
+      }
+    ]
+  }
+}

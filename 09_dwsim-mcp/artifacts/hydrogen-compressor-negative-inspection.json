@@ -1,0 +1,31 @@
+{
+  "feed": {
+    "temperature_K": 308.15,
+    "pressure_Pa": 2000000.0,
+    "mass_flow_kg_s": 0.1,
+    "molar_flow_mol_s": 49.60612734885013
+  },
+  "out": {
+    "temperature_K": 40.31607870899122,
+    "pressure_Pa": 101325.0,
+    "mass_flow_kg_s": 0.1,
+    "molar_flow_mol_s": 49.60612734885013
+  },
+  "compressor_results": {
+    "name": "K-101",
+    "type": "Compressor",
+    "calculated": true,
+    "error": "",
+    "properties": {}
+  },
+  "xml_property_snippets": {
+    "PressureRatio": " <DeltaP>-1898675</DeltaP> <DeltaT>-267.8339212910088</DeltaT> <DeltaQ>-334.9527198213507</DeltaQ> <POut>101325</POut> <PressureRatio>0.0506625</PressureRatio> <AdiabaticCoefficient>1.450284548518075</AdiabaticCoefficient> <PolytropicCoefficient>3.228852749431912</PolytropicCoefficient> <AdiabaticHead>-164864.01193400178</AdiabaticHead> <PolytropicHead>-107",
+    "POut": "y>75</AdiabaticEfficiency> <DeltaP>-1898675</DeltaP> <DeltaT>-267.8339212910088</DeltaT> <DeltaQ>-334.9527198213507</DeltaQ> <POut>101325</POut> <PressureRatio>0.0506625</PressureRatio> <AdiabaticCoefficient>1.450284548518075</AdiabaticCoefficient> <PolytropicCoefficient>3.228852749431912</PolytropicCoefficient> <AdiabaticHead>-164864.01193400178</Adiaba",
+    "OutletPressure": "ugal</Item> <Item>Reciprocating</Item> </EquipmentTypes> <OutletTemperature>40.31607870899122</OutletTemperature> <CalcMode>OutletPressure</CalcMode> <ProcessPath>Adiabatic</ProcessPath> <IgnorePhase>false</IgnorePhase> <PolytropicEfficiency>48.73366365977167</PolytropicEfficiency> <AdiabaticEfficiency>75</AdiabaticEfficiency> <DeltaP>-1898675</DeltaP> ",
+    "Efficiency": "erature> <CalcMode>OutletPressure</CalcMode> <ProcessPath>Adiabatic</ProcessPath> <IgnorePhase>false</IgnorePhase> <PolytropicEfficiency>48.73366365977167</PolytropicEfficiency> <AdiabaticEfficiency>75</AdiabaticEfficiency> <DeltaP>-1898675</DeltaP> <DeltaT>-267.8339212910088</DeltaT> <DeltaQ>-334.9527198213507</DeltaQ> <POut>101325</POut> <Pressur",
+    "DeltaP": "e>false</IgnorePhase> <PolytropicEfficiency>48.73366365977167</PolytropicEfficiency> <AdiabaticEfficiency>75</AdiabaticEfficiency> <DeltaP>-1898675</DeltaP> <DeltaT>-267.8339212910088</DeltaT> <DeltaQ>-334.9527198213507</DeltaQ> <POut>101325</POut> <PressureRatio>0.0506625</PressureRatio> <AdiabaticCoefficient>1.450284548518075</AdiabaticCoefficient> ",
+    "AdiabaticEfficiency": "rocessPath>Adiabatic</ProcessPath> <IgnorePhase>false</IgnorePhase> <PolytropicEfficiency>48.73366365977167</PolytropicEfficiency> <AdiabaticEfficiency>75</AdiabaticEfficiency> <DeltaP>-1898675</DeltaP> <DeltaT>-267.8339212910088</DeltaT> <DeltaQ>-334.9527198213507</DeltaQ> <POut>101325</POut> <PressureRatio>0.0506625</PressureRatio> <AdiabaticCoefficient>1.45028",
+    "Power": "pType></EquipType> <CurvesDB></CurvesDB> <CurveFlow>0</CurveFlow> <CurveEff>0</CurveEff> <CurveHead>0</CurveHead> <CurvePower>0</CurvePower> <Speed>1500</Speed> <HeatDuty>-334.9527198213507</HeatDuty> <PressureIncrease>-1898675</PressureIncrease> <TemperatureChange>-267.8339212910088</TemperatureChange> <MobileCompatible>true</MobileCompatible",
+    "DeltaQ": "ropicEfficiency> <AdiabaticEfficiency>75</AdiabaticEfficiency> <DeltaP>-1898675</DeltaP> <DeltaT>-267.8339212910088</DeltaT> <DeltaQ>-334.9527198213507</DeltaQ> <POut>101325</POut> <PressureRatio>0.0506625</PressureRatio> <AdiabaticCoefficient>1.450284548518075</AdiabaticCoefficient> <PolytropicCoefficient>3.228852749431912</PolytropicCoefficient> <A"
+  }
+}

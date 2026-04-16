@@ -1,0 +1,51 @@
+{
+  "server": {
+    "name": "dwsim-mcp-server",
+    "version": "1.0.0"
+  },
+  "tool_count": 28,
+  "property_package": "CoolProp",
+  "solve": {
+    "ok": true,
+    "error_count": 0,
+    "errors": [],
+    "objects": [
+      {
+        "name": "FEED",
+        "type": "MaterialStream",
+        "calculated": true,
+        "error": ""
+      }
+    ]
+  },
+  "diagnostics": {
+    "unsolved": [],
+    "warnings": [],
+    "unsolved_count": 0,
+    "warning_count": 0
+  },
+  "stream": {
+    "temperature_K": 298.15,
+    "pressure_Pa": 101325.0,
+    "mass_flow_kg_s": 1.0,
+    "molar_flow_mol_s": 55.50843506179199
+  },
+  "summary": {
+    "name": "MCP Smoke Test",
+    "compounds": [
+      "Water"
+    ],
+    "property_packages": [
+      null
+    ],
+    "streams_count": 1,
+    "unitops_count": 0,
+    "total_objects": 1
+  },
+  "saved": {
+    "saved": "/workspace/mcp-smoke-test.dwxmz"
+  },
+  "closed": {
+    "closed": true
+  }
+}
