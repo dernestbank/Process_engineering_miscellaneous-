@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400.0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700">Global monotonic sensitivity in bounded 2,000-point scenario exploration</text>
+<line x1="485.0" y1="55" x2="485.0" y2="445" stroke="black" stroke-width="1.2"/>
+<rect x="485.0" y="70.375" width="239.5230670732667" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="83.375" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">electricity price usd kwh</text>
+<text x="730.5230670732667" y="83.375" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">+0.904</text>
+<rect x="485.0" y="119.125" width="98.57965894491474" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="132.125" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">system capex usd kw</text>
+<text x="589.5796589449147" y="132.125" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">+0.372</text>
+<rect x="485.0" y="167.875" width="45.455552656388136" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="180.875" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">system sec kwh per kg</text>
+<text x="536.4555526563881" y="180.875" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">+0.172</text>
+<rect x="458.37562102640527" y="216.625" width="26.62437897359473" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="229.625" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">availability</text>
+<text x="452.37562102640527" y="229.625" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">-0.100</text>
+<rect x="485.0" y="265.375" width="13.122921603230395" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="278.375" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">stack capex usd kw</text>
+<text x="504.1229216032304" y="278.375" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">+0.050</text>
+<rect x="485.0" y="314.125" width="8.545909491477346" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="327.125" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">installation factor</text>
+<text x="499.54590949147735" y="327.125" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">+0.032</text>
+<rect x="477.2812055353014" y="362.875" width="7.71879446469859" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="375.875" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">stack lifetime h</text>
+<text x="471.2812055353014" y="375.875" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">-0.029</text>
+<rect x="480.9773272168318" y="411.625" width="4.022672783168218" height="18" fill="#d9d9d9" stroke="black" stroke-width="0.6"/>
+<text x="210" y="424.625" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">degradation mv per kh</text>
+<text x="474.9773272168318" y="424.625" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">-0.015</text>
+<text x="220.0" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">-1</text>
+<text x="352.5" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">-0.5</text>
+<text x="485.0" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">0</text>
+<text x="617.5" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">0.5</text>
+<text x="750.0" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">1</text>
+<text x="485.0" y="482" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400">Spearman rank correlation with modeled LCOH</text>
+<text x="220" y="45" text-anchor="start" font-family="Arial, sans-serif" font-size="9" font-weight="400">Ranges mix DOE-anchored technology bounds and explicit project scenario bounds; not a probability model.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700">Discounted lifecycle LCOH under DOE PEM status/target combinations</text>
+<line x1="80" y1="400.0" x2="730" y2="400.0" stroke="black" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="70" y="404.0" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">1</text>
+<line x1="80" y1="338.3928571428571" x2="730" y2="338.3928571428571" stroke="black" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="70" y="342.3928571428571" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">2</text>
+<line x1="80" y1="276.7857142857143" x2="730" y2="276.7857142857143" stroke="black" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="70" y="280.7857142857143" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">3</text>
+<line x1="80" y1="215.17857142857144" x2="730" y2="215.17857142857144" stroke="black" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="70" y="219.17857142857144" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">4</text>
+<line x1="80" y1="153.57142857142856" x2="730" y2="153.57142857142856" stroke="black" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="70" y="157.57142857142856" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">5</text>
+<line x1="80" y1="91.96428571428572" x2="730" y2="91.96428571428572" stroke="black" stroke-width="0.6" stroke-dasharray="3,4"/>
+<text x="70" y="95.96428571428572" text-anchor="end" font-family="Arial, sans-serif" font-size="10" font-weight="400">6</text>
+<line x1="80.0" y1="55" x2="80.0" y2="400" stroke="black" stroke-width="0.4" stroke-dasharray="2,5"/>
+<text x="80.0" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">0.03</text>
+<line x1="405.0" y1="55" x2="405.0" y2="400" stroke="black" stroke-width="0.4" stroke-dasharray="2,5"/>
+<text x="405.0" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">0.05</text>
+<line x1="730.0" y1="55" x2="730.0" y2="400" stroke="black" stroke-width="0.4" stroke-dasharray="2,5"/>
+<text x="730.0" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="400">0.07</text>
+<line x1="80.0" y1="229.1511625246356" x2="405.0" y2="156.84590364570218" stroke="black" stroke-width="2"/>
+<line x1="405.0" y1="156.84590364570218" x2="730.0" y2="84.5406447667686" stroke="black" stroke-width="2"/>
+<circle cx="80.0" cy="229.1511625246356" r="4" fill="black" stroke="black"/>
+<circle cx="405.0" cy="156.84590364570218" r="4" fill="black" stroke="black"/>
+<circle cx="730.0" cy="84.5406447667686" r="4" fill="black" stroke="black"/>
+<line x1="80.0" y1="336.0323339135768" x2="405.0" y2="268.9735929419827" stroke="black" stroke-width="2" stroke-dasharray="8,4"/>
+<line x1="405.0" y1="268.9735929419827" x2="730.0" y2="201.9148519703885" stroke="black" stroke-width="2" stroke-dasharray="8,4"/>
+<circle cx="80.0" cy="336.0323339135768" r="4" fill="white" stroke="black"/>
+<circle cx="405.0" cy="268.9735929419827" r="4" fill="white" stroke="black"/>
+<circle cx="730.0" cy="201.9148519703885" r="4" fill="white" stroke="black"/>
+<line x1="80.0" y1="356.8307129894155" x2="405.0" y2="296.2728696504138" stroke="black" stroke-width="2" stroke-dasharray="2,3"/>
+<line x1="405.0" y1="296.2728696504138" x2="730.0" y2="235.71502631141203" stroke="black" stroke-width="2" stroke-dasharray="2,3"/>
+<circle cx="80.0" cy="356.8307129894155" r="4" fill="white" stroke="black"/>
+<circle cx="405.0" cy="296.2728696504138" r="4" fill="white" stroke="black"/>
+<circle cx="730.0" cy="235.71502631141203" r="4" fill="white" stroke="black"/>
+<line x1="80" y1="55" x2="80" y2="400" stroke="black" stroke-width="1.2"/>
+<line x1="80" y1="400" x2="730" y2="400" stroke="black" stroke-width="1.2"/>
+<text x="20" y="227.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400">LCOH [USD/kg H2]</text>
+<text x="405.0" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400">Electricity price [USD/kWh]</text>
+<line x1="500" y1="74" x2="535" y2="74" stroke="black" stroke-width="2"/>
+<circle cx="518" cy="74" r="3" fill="black" stroke="black"/>
+<text x="545" y="78" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">DOE 2022 status</text>
+<line x1="500" y1="94" x2="535" y2="94" stroke="black" stroke-width="2" stroke-dasharray="8,4"/>
+<circle cx="518" cy="94" r="3" fill="white" stroke="black"/>
+<text x="545" y="98" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">DOE 2026 target</text>
+<line x1="500" y1="114" x2="535" y2="114" stroke="black" stroke-width="2" stroke-dasharray="2,3"/>
+<circle cx="518" cy="114" r="3" fill="white" stroke="black"/>
+<text x="545" y="118" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="400">DOE ultimate</text>
+<text x="80" y="427" text-anchor="start" font-family="Arial, sans-serif" font-size="9" font-weight="400">Constant-production degradation boundary; project finance/installation assumptions retained.</text>
+</svg>
