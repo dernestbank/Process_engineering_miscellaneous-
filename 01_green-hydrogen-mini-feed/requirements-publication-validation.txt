@@ -1,0 +1,4 @@
+# Optional publication-validation environment only
+# The core mini-FEED model remains Python-standard-library-only.
+CoolProp==8.0.0
+numpy==2.5.2
