@@ -1,0 +1,427 @@
+{
+  "method_closure": {
+    "original_annualized_lcoh_usd_kg": 1.9446404436285545,
+    "discounted_pv_lcoh_usd_kg": 1.944640443628554,
+    "relative_difference": -2.2836571732583384e-16
+  },
+  "target_component_decomposition": {
+    "electricity_price_usd_kwh": 0.03,
+    "baseline_lcoh_usd_kg": 1.944640443628554,
+    "replacement_only_lcoh_usd_kg": 1.9748148479565688,
+    "replacement_plus_degradation_lcoh_usd_kg": 2.0383157393738256,
+    "replacement_adder_usd_kg": 0.03017440432801477,
+    "degradation_adder_usd_kg": 0.06350089141725679,
+    "combined_adder_usd_kg": 0.09367529574527156,
+    "replacement_count": 1
+  },
+  "original_compressor_sanity": {
+    "basis": "31->351 bar, 3 stages, idealized intercooling",
+    "modeled_specific_kwh_kg": 1.305855734646106,
+    "ideal_isothermal_lower_bound_kwh_kg": 0.8705673647671338,
+    "modeled_to_isothermal_ratio": 1.5000053844143428,
+    "interpretation": "screen must exceed same-basis ideal isothermal minimum; auxiliaries/leakage/vendor inefficiency are excluded"
+  },
+  "dwsim_cross_validation": {
+    "basis": "3000 kg/day H2, 20->200 bar, 308.15 K, one stage, eta_s=0.75",
+    "mini_feed_constant_k_duty_kw": 192.13570126129594,
+    "dwsim_peng_robinson_duty_kw": 196.52453549306315,
+    "dwsim_nist_shomate_screen_kw": 193.92494905579218,
+    "mini_feed_vs_dwsim_relative_diff": -0.022332245796973963,
+    "dwsim_vs_nist_relative_diff": 0.013405115999401765,
+    "dwsim_physical_gates_pass": true
+  },
+  "doe_scenario_rows": [
+    {
+      "case": "DOE_2022_status",
+      "electricity_price_usd_kwh": 0.03,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 55.0,
+      "system_capex_usd_kw": 1000.0,
+      "stack_capex_usd_kw": 450.0,
+      "stack_lifetime_h": 40000.0,
+      "degradation_mv_per_kh": 4.8,
+      "replacement_count": 3,
+      "discounted_lifecycle_lcoh_usd_kg": 3.773198521339248
+    },
+    {
+      "case": "DOE_2026_target",
+      "electricity_price_usd_kwh": 0.03,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 51.0,
+      "system_capex_usd_kw": 250.0,
+      "stack_capex_usd_kw": 100.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.3,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 2.0383157393738256
+    },
+    {
+      "case": "DOE_ultimate",
+      "electricity_price_usd_kwh": 0.03,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 46.0,
+      "system_capex_usd_kw": 150.0,
+      "stack_capex_usd_kw": 50.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.0,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 1.7007188616210824
+    },
+    {
+      "case": "DOE_2022_status",
+      "electricity_price_usd_kwh": 0.03,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 55.0,
+      "system_capex_usd_kw": 1000.0,
+      "stack_capex_usd_kw": 450.0,
+      "stack_lifetime_h": 40000.0,
+      "degradation_mv_per_kh": 4.8,
+      "replacement_count": 3,
+      "discounted_lifecycle_lcoh_usd_kg": 3.8568545841530946
+    },
+    {
+      "case": "DOE_2026_target",
+      "electricity_price_usd_kwh": 0.03,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 51.0,
+      "system_capex_usd_kw": 250.0,
+      "stack_capex_usd_kw": 100.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.3,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 2.052967460890227
+    },
+    {
+      "case": "DOE_ultimate",
+      "electricity_price_usd_kwh": 0.03,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 46.0,
+      "system_capex_usd_kw": 150.0,
+      "stack_capex_usd_kw": 50.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.0,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 1.7079248998552892
+    },
+    {
+      "case": "DOE_2022_status",
+      "electricity_price_usd_kwh": 0.05,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 55.0,
+      "system_capex_usd_kw": 1000.0,
+      "stack_capex_usd_kw": 450.0,
+      "stack_lifetime_h": 40000.0,
+      "degradation_mv_per_kh": 4.8,
+      "replacement_count": 3,
+      "discounted_lifecycle_lcoh_usd_kg": 4.946849100243675
+    },
+    {
+      "case": "DOE_2026_target",
+      "electricity_price_usd_kwh": 0.05,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 51.0,
+      "system_capex_usd_kw": 250.0,
+      "stack_capex_usd_kw": 100.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.3,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 3.1268054478982523
+    },
+    {
+      "case": "DOE_ultimate",
+      "electricity_price_usd_kwh": 0.05,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 46.0,
+      "system_capex_usd_kw": 150.0,
+      "stack_capex_usd_kw": 50.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.0,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 2.6836867535005298
+    },
+    {
+      "case": "DOE_2022_status",
+      "electricity_price_usd_kwh": 0.05,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 55.0,
+      "system_capex_usd_kw": 1000.0,
+      "stack_capex_usd_kw": 450.0,
+      "stack_lifetime_h": 40000.0,
+      "degradation_mv_per_kh": 4.8,
+      "replacement_count": 3,
+      "discounted_lifecycle_lcoh_usd_kg": 5.029794282140691
+    },
+    {
+      "case": "DOE_2026_target",
+      "electricity_price_usd_kwh": 0.05,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 51.0,
+      "system_capex_usd_kw": 250.0,
+      "stack_capex_usd_kw": 100.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.3,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 3.140752804079388
+    },
+    {
+      "case": "DOE_ultimate",
+      "electricity_price_usd_kwh": 0.05,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 46.0,
+      "system_capex_usd_kw": 150.0,
+      "stack_capex_usd_kw": 50.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.0,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 2.690301330824093
+    },
+    {
+      "case": "DOE_2022_status",
+      "electricity_price_usd_kwh": 0.07,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 55.0,
+      "system_capex_usd_kw": 1000.0,
+      "stack_capex_usd_kw": 450.0,
+      "stack_lifetime_h": 40000.0,
+      "degradation_mv_per_kh": 4.8,
+      "replacement_count": 3,
+      "discounted_lifecycle_lcoh_usd_kg": 6.120499679148104
+    },
+    {
+      "case": "DOE_2026_target",
+      "electricity_price_usd_kwh": 0.07,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 51.0,
+      "system_capex_usd_kw": 250.0,
+      "stack_capex_usd_kw": 100.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.3,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 4.2152951564226795
+    },
+    {
+      "case": "DOE_ultimate",
+      "electricity_price_usd_kwh": 0.07,
+      "degradation_mode": "constant_production",
+      "system_sec_kwh_per_kg": 46.0,
+      "system_capex_usd_kw": 150.0,
+      "stack_capex_usd_kw": 50.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.0,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 3.6666546453799786
+    },
+    {
+      "case": "DOE_2022_status",
+      "electricity_price_usd_kwh": 0.07,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 55.0,
+      "system_capex_usd_kw": 1000.0,
+      "stack_capex_usd_kw": 450.0,
+      "stack_lifetime_h": 40000.0,
+      "degradation_mv_per_kh": 4.8,
+      "replacement_count": 3,
+      "discounted_lifecycle_lcoh_usd_kg": 6.2027339801282855
+    },
+    {
+      "case": "DOE_2026_target",
+      "electricity_price_usd_kwh": 0.07,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 51.0,
+      "system_capex_usd_kw": 250.0,
+      "stack_capex_usd_kw": 100.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.3,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 4.228538147268546
+    },
+    {
+      "case": "DOE_ultimate",
+      "electricity_price_usd_kwh": 0.07,
+      "degradation_mode": "fixed_power",
+      "system_sec_kwh_per_kg": 46.0,
+      "system_capex_usd_kw": 150.0,
+      "stack_capex_usd_kw": 50.0,
+      "stack_lifetime_h": 80000.0,
+      "degradation_mv_per_kh": 2.0,
+      "replacement_count": 1,
+      "discounted_lifecycle_lcoh_usd_kg": 3.672677761792898
+    }
+  ],
+  "one_at_a_time_sensitivity": [
+    {
+      "parameter": "electricity_price_usd_kwh",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 0.02,
+      "low_lcoh_usd_kg": 1.4940708851116127,
+      "high_value": 0.08,
+      "high_lcoh_usd_kg": 4.7595400106848915,
+      "low_delta_usd_kg": -0.5442448542622129,
+      "high_delta_usd_kg": 2.721224271311066,
+      "span_usd_kg": 3.265469125573279
+    },
+    {
+      "parameter": "system_capex_usd_kw",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 150.0,
+      "low_lcoh_usd_kg": 1.8964330304701575,
+      "high_value": 1000.0,
+      "high_lcoh_usd_kg": 3.1024360561513413,
+      "low_delta_usd_kg": -0.14188270890366805,
+      "high_delta_usd_kg": 1.0641203167775157,
+      "span_usd_kg": 1.2060030256811838
+    },
+    {
+      "parameter": "system_sec_kwh_per_kg",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 46.0,
+      "low_lcoh_usd_kg": 1.8505822906888074,
+      "high_value": 55.0,
+      "high_lcoh_usd_kg": 2.18850249832184,
+      "low_delta_usd_kg": -0.18773344868501818,
+      "high_delta_usd_kg": 0.15018675894801436,
+      "span_usd_kg": 0.33792020763303254
+    },
+    {
+      "parameter": "availability",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 0.6,
+      "low_lcoh_usd_kg": 2.207452031951972,
+      "high_value": 0.95,
+      "high_lcoh_usd_kg": 2.03342384026252,
+      "low_delta_usd_kg": 0.16913629257814655,
+      "high_delta_usd_kg": -0.004891899111305609,
+      "span_usd_kg": 0.17402819168945216
+    },
+    {
+      "parameter": "stack_capex_usd_kw",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 50.0,
+      "low_lcoh_usd_kg": 2.0232285372098184,
+      "high_value": 450.0,
+      "high_lcoh_usd_kg": 2.143926154521877,
+      "low_delta_usd_kg": -0.015087202164007163,
+      "high_delta_usd_kg": 0.10561041514805147,
+      "span_usd_kg": 0.12069761731205864
+    },
+    {
+      "parameter": "installation_factor",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 1.5,
+      "low_lcoh_usd_kg": 1.979197943997297,
+      "high_value": 2.0,
+      "high_lcoh_usd_kg": 2.0777276029581775,
+      "low_delta_usd_kg": -0.059117795376528504,
+      "high_delta_usd_kg": 0.03941186358435189,
+      "span_usd_kg": 0.0985296589608804
+    },
+    {
+      "parameter": "degradation_mv_per_kh",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 2.0,
+      "low_lcoh_usd_kg": 2.030033014406357,
+      "high_value": 4.8,
+      "high_lcoh_usd_kg": 2.107338447436061,
+      "low_delta_usd_kg": -0.008282724967468624,
+      "high_delta_usd_kg": 0.06902270806223543,
+      "span_usd_kg": 0.07730543302970405
+    },
+    {
+      "parameter": "stack_lifetime_h",
+      "baseline_lcoh_usd_kg": 2.0383157393738256,
+      "low_value": 40000.0,
+      "low_lcoh_usd_kg": 2.073959816170183,
+      "high_value": 80000.0,
+      "high_lcoh_usd_kg": 2.0383157393738256,
+      "low_delta_usd_kg": 0.03564407679635728,
+      "high_delta_usd_kg": 0.0,
+      "span_usd_kg": 0.03564407679635728
+    }
+  ],
+  "bounded_sensitivity_summary": {
+    "classification": "deterministic seeded Latin-hypercube exploration of bounded scenarios; not a calibrated probability distribution",
+    "seed": 20260830,
+    "samples": 2000,
+    "bounds": {
+      "electricity_price_usd_kwh": [
+        0.02,
+        0.08
+      ],
+      "system_sec_kwh_per_kg": [
+        46.0,
+        55.0
+      ],
+      "system_capex_usd_kw": [
+        150.0,
+        1000.0
+      ],
+      "stack_capex_usd_kw": [
+        50.0,
+        450.0
+      ],
+      "stack_lifetime_h": [
+        40000.0,
+        80000.0
+      ],
+      "degradation_mv_per_kh": [
+        2.0,
+        4.8
+      ],
+      "availability": [
+        0.6,
+        0.95
+      ],
+      "installation_factor": [
+        1.5,
+        2.0
+      ]
+    },
+    "lcoh_min": 1.3952534374990448,
+    "lcoh_p05": 2.116704230164416,
+    "lcoh_median": 3.8430126930940283,
+    "lcoh_p95": 5.498302489814474,
+    "lcoh_max": 6.636524495543585,
+    "rank_correlations": [
+      {
+        "parameter": "electricity_price_usd_kwh",
+        "spearman_rho": 0.9038606304651576,
+        "abs_rho": 0.9038606304651576
+      },
+      {
+        "parameter": "system_capex_usd_kw",
+        "spearman_rho": 0.37199871299967824,
+        "abs_rho": 0.37199871299967824
+      },
+      {
+        "parameter": "system_sec_kwh_per_kg",
+        "spearman_rho": 0.17153038738259685,
+        "abs_rho": 0.17153038738259685
+      },
+      {
+        "parameter": "availability",
+        "spearman_rho": -0.10046935461733865,
+        "abs_rho": 0.10046935461733865
+      },
+      {
+        "parameter": "stack_capex_usd_kw",
+        "spearman_rho": 0.04952045888011472,
+        "abs_rho": 0.04952045888011472
+      },
+      {
+        "parameter": "installation_factor",
+        "spearman_rho": 0.032248715062178766,
+        "abs_rho": 0.032248715062178766
+      },
+      {
+        "parameter": "stack_lifetime_h",
+        "spearman_rho": -0.02912752628188157,
+        "abs_rho": 0.02912752628188157
+      },
+      {
+        "parameter": "degradation_mv_per_kh",
+        "spearman_rho": -0.015179897294974324,
+        "abs_rho": 0.015179897294974324
+      }
+    ]
+  }
+}

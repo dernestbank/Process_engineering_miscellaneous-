@@ -1,0 +1,33 @@
+test_pid_svg_is_parseable (test_artifacts.ArtifactTests.test_pid_svg_is_parseable) ... ok
+test_summary_svg_is_parseable (test_artifacts.ArtifactTests.test_summary_svg_is_parseable) ... ok
+test_tea_sensitivity_grid_and_direction (test_artifacts.ArtifactTests.test_tea_sensitivity_grid_and_direction) ... ok
+test_validated_summary_contains_required_metrics (test_artifacts.ArtifactTests.test_validated_summary_contains_required_metrics) ... ok
+test_capital_recovery_factor (test_mini_feed.MiniFeedTests.test_capital_recovery_factor) ... ok
+test_compressor_pressure_ratio_closure (test_mini_feed.MiniFeedTests.test_compressor_pressure_ratio_closure) ... ok
+test_electrolysis_stoichiometry (test_mini_feed.MiniFeedTests.test_electrolysis_stoichiometry) ... ok
+test_energy_balance_positive (test_mini_feed.MiniFeedTests.test_energy_balance_positive) ... ok
+test_hourly_hydrogen_rate (test_mini_feed.MiniFeedTests.test_hourly_hydrogen_rate) ... ok
+test_invalid_availability_raises (test_mini_feed.MiniFeedTests.test_invalid_availability_raises) ... ok
+test_negative_heat_rejection_flags_nonphysical_sec (test_mini_feed.MiniFeedTests.test_negative_heat_rejection_flags_nonphysical_sec) ... ok
+test_screening_lcoh_is_positive (test_mini_feed.MiniFeedTests.test_screening_lcoh_is_positive) ... ok
+test_separator_screen_is_positive (test_mini_feed.MiniFeedTests.test_separator_screen_is_positive) ... ok
+test_water_pump_screen_is_positive (test_mini_feed.MiniFeedTests.test_water_pump_screen_is_positive) ... ok
+test_degradation_increases_cost_vs_same_no_degradation_case (test_publication_upgrade.TestPublicationUpgrade.test_degradation_increases_cost_vs_same_no_degradation_case) ... ok
+test_discounted_model_closes_to_original_when_no_replacements_or_degradation (test_publication_upgrade.TestPublicationUpgrade.test_discounted_model_closes_to_original_when_no_replacements_or_degradation) ... ok
+test_doe_scenario_ordering_at_fixed_power_price (test_publication_upgrade.TestPublicationUpgrade.test_doe_scenario_ordering_at_fixed_power_price) ... ok
+test_dwsim_matched_basis_crosscheck (test_publication_upgrade.TestPublicationUpgrade.test_dwsim_matched_basis_crosscheck) ... ok
+test_faraday_voltage_to_sec_factor (test_publication_upgrade.TestPublicationUpgrade.test_faraday_voltage_to_sec_factor) ... ok
+test_fixed_power_boundary_is_not_more_optimistic_than_constant_production (test_publication_upgrade.TestPublicationUpgrade.test_fixed_power_boundary_is_not_more_optimistic_than_constant_production) ... ok
+test_higher_electricity_price_increases_lcoh (test_publication_upgrade.TestPublicationUpgrade.test_higher_electricity_price_increases_lcoh) ... ok
+test_invalid_lifecycle_inputs_rejected (test_publication_upgrade.TestPublicationUpgrade.test_invalid_lifecycle_inputs_rejected) ... ok
+test_lhs_is_seeded_and_bounded (test_publication_upgrade.TestPublicationUpgrade.test_lhs_is_seeded_and_bounded) ... ok
+test_publication_artifact_contains_required_sections (test_publication_upgrade.TestPublicationUpgrade.test_publication_artifact_contains_required_sections) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.009s
+
+OK
+VALIDATION_TESTS_RUN=24
+VALIDATION_FAILURES=0
+VALIDATION_ERRORS=0
+VALIDATION_SUCCESS=True

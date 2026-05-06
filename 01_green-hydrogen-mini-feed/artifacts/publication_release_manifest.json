@@ -1,0 +1,186 @@
+{
+  "generated": "2026-08-30",
+  "scope": "Green Hydrogen publication-candidate release artifacts",
+  "files": [
+    {
+      "path": "src/mini_feed.py",
+      "bytes": 6828,
+      "sha256": "84742546c392f2c5c15a56564d4ce0f59d4e857d85897d7af5e34f17da164132"
+    },
+    {
+      "path": "src/publication_upgrade.py",
+      "bytes": 19153,
+      "sha256": "dc03769b34a538e8f3458e9ff06f30d9cf9933db582e5d8c50d79a0d11d7b73c"
+    },
+    {
+      "path": "src/generate_publication_figures.py",
+      "bytes": 9925,
+      "sha256": "ca91308e5f82cf42ed95d9b32188acc9c1336c7d3dd7cc2c6fa050fb34acd466"
+    },
+    {
+      "path": "src/coolprop_compressor_validation.py",
+      "bytes": 5480,
+      "sha256": "430de906a3bc1cf22ed3d68b2990f232c5699285c13533c6ba45b897457b5068"
+    },
+    {
+      "path": "tests/run_validation.py",
+      "bytes": 580,
+      "sha256": "3a32b9ae56a9bae6e968f258542749a69d2cc941940ceba6417d0165e1536201"
+    },
+    {
+      "path": "tests/test_mini_feed.py",
+      "bytes": 2275,
+      "sha256": "53712c419b3e95cf25fb56b421ad0fdff2c8c9d4d0eda1a772eae7ca5da050cd"
+    },
+    {
+      "path": "tests/test_artifacts.py",
+      "bytes": 1616,
+      "sha256": "df4b012f0ec1cd93fc0ef598dcebe7531202dc988da951812f8b5c71fb123af3"
+    },
+    {
+      "path": "tests/test_publication_upgrade.py",
+      "bytes": 6425,
+      "sha256": "2de8fd60da1fd3e5768850ea9eb8b9a04f59ce70dc4af38cd745dff2a5d5db97"
+    },
+    {
+      "path": "publication_validation/test_coolprop_compressor_validation.py",
+      "bytes": 2340,
+      "sha256": "edc81c787719c619d9c52b1495eeb7adf0a33d0606bdc5dd310e62b7df2dbf51"
+    },
+    {
+      "path": "requirements-publication-validation.txt",
+      "bytes": 145,
+      "sha256": "b695fbe023131a01e3406de40916de929424300453e8d1bc928c4f9a8ded8687"
+    },
+    {
+      "path": "docs/ENGINEERING_BASIS.md",
+      "bytes": 166,
+      "sha256": "b75ac7c9040d7de22b39f32bdfad838d6bf28837e1a64cf9e206f8a3d943f865"
+    },
+    {
+      "path": "docs/PUBLICATION_METHODS.md",
+      "bytes": 7055,
+      "sha256": "6a650bb120bdd153c1e14e44e2d56f9ff8148379b6aee9ee453b45e2099235cd"
+    },
+    {
+      "path": "docs/LITERATURE_POSITIONING.md",
+      "bytes": 3458,
+      "sha256": "58263e5a99e609874398111237e20bfa814cfcbb0e1b44a98cde9a1cb5f6c681"
+    },
+    {
+      "path": "docs/LITERATURE_COMPARISON.md",
+      "bytes": 4272,
+      "sha256": "55c5f4daf0beef2c285a4e4f479dc0ab83b59fde62b95ff1b665d4dad7503ada"
+    },
+    {
+      "path": "docs/SAFETY_STANDARDS_CONTEXT.md",
+      "bytes": 2047,
+      "sha256": "e3ef249763b90048a9ea67149d806f3685cd127617b754693488ba01547b16aa"
+    },
+    {
+      "path": "references/PUBLICATION_SOURCES.md",
+      "bytes": 6141,
+      "sha256": "d14ba48bffe274aa72bd5e3c4fe5a629cc7f46d6a8758272f5753150bb04908b"
+    },
+    {
+      "path": "artifacts/publication_upgrade_summary.json",
+      "bytes": 13945,
+      "sha256": "c68b334fd29df45cabf5f698b6f55896e9a004336cf1360c7c8e8134bb8d56f6"
+    },
+    {
+      "path": "artifacts/publication_doe_lifecycle_scenarios.csv",
+      "bytes": 1738,
+      "sha256": "3612af93b768289dcc20346faf031b9d8173ca78c4bd489fed37f9bfa5934e02"
+    },
+    {
+      "path": "artifacts/publication_oat_sensitivity.csv",
+      "bytes": 1289,
+      "sha256": "a186ccccb7882e9fc3c33a8bf3f0124d4b4e84a16db756c60fb48748942bcfb3"
+    },
+    {
+      "path": "artifacts/publication_lhs_sensitivity.csv",
+      "bytes": 338884,
+      "sha256": "8e0e7d1b33e8db05c2d6cda5f89c67d0a1099f4f56484316ca9aabaf4d56680b"
+    },
+    {
+      "path": "artifacts/coolprop_actual_basis_compressor_validation.json",
+      "bytes": 3474,
+      "sha256": "1cbe0b03b65f0064846c0d90584bfdc38c1b96fd9300c42065271b9f3a270898"
+    },
+    {
+      "path": "artifacts/publication_claim_ledger.csv",
+      "bytes": 7055,
+      "sha256": "3bfa0dfb4d0fb2d7efa601d2aeeeaee41d35111294526dbe6ad6ef2f0b3da6dd"
+    },
+    {
+      "path": "artifacts/publication_clean_environment.json",
+      "bytes": 1083,
+      "sha256": "25ba27861471df86be6763db1b2e276abf708eed2de8212968f3aae2a11b5869"
+    },
+    {
+      "path": "figures/publication_lifecycle_lcoh.svg",
+      "bytes": 5463,
+      "sha256": "9612d1b0a07645298ba51443946eed4be2f642180b5b4390e44f22e77de2d8c6"
+    },
+    {
+      "path": "figures/publication_oat_tornado.svg",
+      "bytes": 7246,
+      "sha256": "1fb9315f30cbe0dfe0bda6d7e978680cd2b130c3a89a7bc4fc5d78ecc5166f3f"
+    },
+    {
+      "path": "figures/publication_sensitivity_rank.svg",
+      "bytes": 4592,
+      "sha256": "3482150a0b4e325c157a006ee5e1a09f95e7bbebd010d2e80fd5e3a3e209b03a"
+    },
+    {
+      "path": "figures/publication_compressor_validation.svg",
+      "bytes": 4052,
+      "sha256": "1f78d76b46eb332118cc8ff7690c3acb7f8882dac04abfe6500028038cc077b3"
+    },
+    {
+      "path": "figures/publication_actual_basis_realfluid.svg",
+      "bytes": 4273,
+      "sha256": "5266dcd0af04dd501e68ff562bfe52f49b66557a7453511e4b6f1a09a26bfd1e"
+    },
+    {
+      "path": "reports/preprint-v2.md",
+      "bytes": 30851,
+      "sha256": "6bf2ef48ba5f84a41a0df8fbf25ce49335bc2b639fbc3962592ae491933ce9c3"
+    },
+    {
+      "path": "references/publication.bib",
+      "bytes": 3026,
+      "sha256": "10d31be68ad3472e739365c44613c186d98861cd3ae77ce4644f4a72add84f2c"
+    },
+    {
+      "path": "PUBLICATION_README.md",
+      "bytes": 3126,
+      "sha256": "739e8229ec3670552f5f768833ff331415ea2c9d6eb3e0b6e216f4c49bf75cc8"
+    },
+    {
+      "path": "PUBLICATION_RELEASE_CHECKLIST.md",
+      "bytes": 1766,
+      "sha256": "6cd7b3651618ad087756b474ebebb9202d79a56731ebdb55092c2907420e4bb7"
+    },
+    {
+      "path": "docs/DATA_CODE_AVAILABILITY.md",
+      "bytes": 1968,
+      "sha256": "1500535aaa654ca2d25308362b69c096a8dfa579b8dd404ae8b593c4aaf1ddbd"
+    },
+    {
+      "path": "artifacts/preprint_v2_reconciliation.json",
+      "bytes": 3799,
+      "sha256": "8891359f8d45bfefdbfc84c0d8058af69c9a5c3af54e7beeb43babc3227d9713"
+    }
+  ],
+  "missing": [],
+  "release_scan": {
+    "patterns_checked": [
+      "windows_drive_path",
+      "secret_assignment",
+      "private_key"
+    ],
+    "findings": [],
+    "pass": true
+  }
+}

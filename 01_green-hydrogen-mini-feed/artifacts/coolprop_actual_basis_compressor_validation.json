@@ -1,0 +1,92 @@
+{
+  "tool": {
+    "CoolProp_version": "8.0.0",
+    "CoolProp_gitrevision": "ae81610e7d23efc57f9d051c8e70a4d66e87537f",
+    "fluid": "Hydrogen",
+    "critical_temperature_K": 33.1443326883113
+  },
+  "basis": {
+    "h2_kg_day": 3000.0,
+    "h2_kg_h": 125.0,
+    "suction_bar_abs": 31.0,
+    "discharge_bar_abs": 351.0,
+    "stages": 3,
+    "equal_stage_ratio": 2.2455107622160893,
+    "intercool_temperature_K": 313.15,
+    "isentropic_efficiency": 0.75
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "inlet_pressure_bar": 31.0,
+      "outlet_pressure_bar": 69.61083362869877,
+      "pressure_ratio": 2.2455107622160893,
+      "inlet_temperature_K": 313.15,
+      "isentropic_outlet_temperature_K": 394.6675549408046,
+      "actual_outlet_temperature_K": 422.24913486238484,
+      "inlet_phase": "supercritical",
+      "outlet_phase": "supercritical",
+      "inlet_Z": 1.0177379001047433,
+      "outlet_Z": 1.0317966527647677,
+      "inlet_density_kg_m3": 2.3583232417560995,
+      "outlet_density_kg_m3": 3.87386027878363,
+      "isentropic_work_kJ_kg": 1205.4391653803928,
+      "actual_work_kJ_kg": 1607.2522205071903,
+      "intercooler_duty_kJ_kg": 1587.807936430606,
+      "entropy_generation_proxy_J_kgK": 984.1045936468436
+    },
+    {
+      "stage": 2,
+      "inlet_pressure_bar": 69.61083362869877,
+      "outlet_pressure_bar": 156.31187608007673,
+      "pressure_ratio": 2.2455107622160893,
+      "inlet_temperature_K": 313.15,
+      "isentropic_outlet_temperature_K": 394.613211114466,
+      "actual_outlet_temperature_K": 422.8811335574277,
+      "inlet_phase": "supercritical",
+      "outlet_phase": "supercritical",
+      "inlet_Z": 1.0401463617122644,
+      "outlet_Z": 1.0715439003486953,
+      "inlet_density_kg_m3": 5.181553246498031,
+      "outlet_density_kg_m3": 8.36360855574407,
+      "isentropic_work_kJ_kg": 1242.8114222903466,
+      "actual_work_kJ_kg": 1657.0818963871288,
+      "intercooler_duty_kJ_kg": 1609.2005086104339,
+      "entropy_generation_proxy_J_kgK": 1013.9219687575751
+    },
+    {
+      "stage": 3,
+      "inlet_pressure_bar": 156.31187608007673,
+      "outlet_pressure_bar": 351.0,
+      "pressure_ratio": 2.2455107622160893,
+      "inlet_temperature_K": 313.15,
+      "isentropic_outlet_temperature_K": 394.2470523408359,
+      "actual_outlet_temperature_K": 424.1821439832944,
+      "inlet_phase": "supercritical",
+      "outlet_phase": "supercritical",
+      "inlet_Z": 1.091795475117951,
+      "outlet_Z": 1.1611101111309106,
+      "inlet_density_kg_m3": 11.084810435406132,
+      "outlet_density_kg_m3": 17.278710477597162,
+      "isentropic_work_kJ_kg": 1328.020335451384,
+      "actual_work_kJ_kg": 1770.6937806018454,
+      "intercooler_duty_kJ_kg": 1646.198112479913,
+      "entropy_generation_proxy_J_kgK": 1082.2601816019742
+    }
+  ],
+  "summary": {
+    "mini_feed_constant_k_specific_kwh_kg": 1.305855734646106,
+    "coolprop_realfluid_specific_kwh_kg": 1.3986188604156014,
+    "coolprop_isentropic_specific_kwh_kg_before_efficiency": 1.048964145311701,
+    "relative_difference_coolprop_vs_minifeed": 0.07103627399900704,
+    "mini_feed_power_kw": 163.23196683076324,
+    "coolprop_realfluid_power_kw": 174.82735755195017,
+    "mass_flow_kg_s": 0.034722222222222224,
+    "all_states_above_critical_temperature": true,
+    "no_liquid_or_two_phase_states": true,
+    "all_stage_work_positive": true,
+    "all_intercooler_duty_positive": true,
+    "final_pressure_bar": 351.0,
+    "pressure_target_error_bar": 0.0
+  }
+}

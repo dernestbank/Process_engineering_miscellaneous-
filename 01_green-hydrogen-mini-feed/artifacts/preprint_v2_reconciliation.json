@@ -1,0 +1,153 @@
+{
+  "document": "reports/preprint-v2.md",
+  "checks": [
+    {
+      "check": "constant_k_specific",
+      "pass": true,
+      "detail": "expected textual value 1.3059"
+    },
+    {
+      "check": "coolprop_specific",
+      "pass": true,
+      "detail": "expected textual value 1.3986"
+    },
+    {
+      "check": "coolprop_difference_pct",
+      "pass": true,
+      "detail": "expected textual value 7.10"
+    },
+    {
+      "check": "target_base_lcoh",
+      "pass": true,
+      "detail": "expected textual value 1.9446"
+    },
+    {
+      "check": "target_full_lcoh",
+      "pass": true,
+      "detail": "expected textual value 2.0383"
+    },
+    {
+      "check": "lhs_median",
+      "pass": true,
+      "detail": "expected textual value 3.843"
+    },
+    {
+      "check": "lhs_p05",
+      "pass": true,
+      "detail": "expected textual value 2.117"
+    },
+    {
+      "check": "lhs_p95",
+      "pass": true,
+      "detail": "expected textual value 5.498"
+    },
+    {
+      "check": "dwsim_difference",
+      "pass": true,
+      "detail": "expected 2.23%"
+    },
+    {
+      "check": "core_test_count",
+      "pass": true,
+      "detail": "27/27 must appear"
+    },
+    {
+      "check": "optional_test_count",
+      "pass": true,
+      "detail": "6/6 must appear"
+    },
+    {
+      "check": "five_figure_refs",
+      "pass": true,
+      "detail": "found 5 figure refs"
+    },
+    {
+      "check": "figure:publication_compressor_validation.svg",
+      "pass": true,
+      "detail": "figures/publication_compressor_validation.svg"
+    },
+    {
+      "check": "figure:publication_actual_basis_realfluid.svg",
+      "pass": true,
+      "detail": "figures/publication_actual_basis_realfluid.svg"
+    },
+    {
+      "check": "figure:publication_lifecycle_lcoh.svg",
+      "pass": true,
+      "detail": "figures/publication_lifecycle_lcoh.svg"
+    },
+    {
+      "check": "figure:publication_oat_tornado.svg",
+      "pass": true,
+      "detail": "figures/publication_oat_tornado.svg"
+    },
+    {
+      "check": "figure:publication_sensitivity_rank.svg",
+      "pass": true,
+      "detail": "figures/publication_sensitivity_rank.svg"
+    },
+    {
+      "check": "reference_numbers_match",
+      "pass": true,
+      "detail": "cited=[1, 2, 3, 4, 5, 6, 7, 8, 9]; refs=[1, 2, 3, 4, 5, 6, 7, 8, 9]"
+    },
+    {
+      "check": "reference_sequence_1_to_9",
+      "pass": true,
+      "detail": "refs=[1, 2, 3, 4, 5, 6, 7, 8, 9]"
+    },
+    {
+      "check": "boundary:not a vendor design",
+      "pass": true,
+      "detail": "not a vendor design"
+    },
+    {
+      "check": "boundary:not equivalent to H2A",
+      "pass": true,
+      "detail": "not equivalent to H2A"
+    },
+    {
+      "check": "boundary:not probabilities",
+      "pass": true,
+      "detail": "not probabilities"
+    },
+    {
+      "check": "boundary:does not claim",
+      "pass": true,
+      "detail": "does not claim"
+    },
+    {
+      "check": "boundary:supplemental",
+      "pass": true,
+      "detail": "supplemental"
+    },
+    {
+      "check": "forbidden:ISO compliant",
+      "pass": true,
+      "detail": "ISO compliant"
+    },
+    {
+      "check": "forbidden:NFPA compliant",
+      "pass": true,
+      "detail": "NFPA compliant"
+    },
+    {
+      "check": "forbidden:bankable LCOH",
+      "pass": true,
+      "detail": "bankable LCOH"
+    },
+    {
+      "check": "forbidden:commercial compressor performance",
+      "pass": true,
+      "detail": "commercial compressor performance"
+    },
+    {
+      "check": "forbidden:affirmative validated cooling-duty claim",
+      "pass": true,
+      "detail": "hits=[]"
+    }
+  ],
+  "passed": 29,
+  "failed": 0,
+  "all_pass": true
+}
