@@ -1,0 +1,39 @@
+{
+  "n_train": 500,
+  "n_features": 52,
+  "pca_components": 31,
+  "variance_explained": 0.9023187083972756,
+  "t2_limit_99pct": 59.173946572218654,
+  "spe_limit_99pct": 17.518551283802683,
+  "fault_start_sample_assumption": 160,
+  "metrics": [
+    {
+      "fault": 0,
+      "pre_alarm_rate": 0.025,
+      "post_alarm_rate": 0.03875,
+      "detection_delay_samples": 35,
+      "top_spe_variables": "33,38,31,36,25"
+    },
+    {
+      "fault": 1,
+      "pre_alarm_rate": 0.00625,
+      "post_alarm_rate": 0.9975,
+      "detection_delay_samples": 2,
+      "top_spe_variables": "29,21,31,30,20"
+    },
+    {
+      "fault": 4,
+      "pre_alarm_rate": 0.0375,
+      "post_alarm_rate": 0.9975,
+      "detection_delay_samples": 0,
+      "top_spe_variables": "51,9,33,38,31"
+    },
+    {
+      "fault": 6,
+      "pre_alarm_rate": 0.0125,
+      "post_alarm_rate": 1.0,
+      "detection_delay_samples": 0,
+      "top_spe_variables": "9,20,51,46,38"
+    }
+  ]
+}
