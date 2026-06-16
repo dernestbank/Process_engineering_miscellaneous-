@@ -1,0 +1,49 @@
+{
+  "project": "Electrolyzer Test & Stack Performance Analytics",
+  "date": "2026-08-29",
+  "evidence_gate": "PASSED",
+  "pytest": {
+    "passed": 13,
+    "failed": 0
+  },
+  "figures": {
+    "svg": 4,
+    "png": 4,
+    "svg_xml_parse": "PASSED"
+  },
+  "source_integrity": {
+    "size_bytes": 199357168,
+    "md5": "b161b3a2eb0d655266bd13618da386a7",
+    "status": "PASSED"
+  },
+  "source_rows_profiled": 23764321,
+  "polarization": {
+    "curves": 64,
+    "points": 1088
+  },
+  "h2_characterization_cells": 224,
+  "heldout_model": {
+    "test_cycles": "13-16",
+    "train_cycles": "1-12",
+    "mae_mV_range": [
+      11.9458402925,
+      18.0409499271
+    ],
+    "rmse_mV_range": [
+      16.5960917387,
+      25.1798222134
+    ],
+    "r2_range": [
+      0.9844069214,
+      0.9910409015
+    ],
+    "bootstrap_p97p5_mae_mV_range": [
+      20.3621077097,
+      37.5449300177
+    ]
+  },
+  "retained_negative_evidence": [
+    "PtNano phase-II H2 slope does not closely reconcile with publication",
+    "PtNano/PtBlack pressure signal contains physically impossible acquisition artifacts"
+  ]
+}

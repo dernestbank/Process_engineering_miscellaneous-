@@ -1,0 +1,9 @@
+{
+  "h2_characterization_rows_aggregated": 224,
+  "expected_h2_cells": 224,
+  "observed_h2_cells": 224,
+  "polarization_3A_curves": 64,
+  "expected_polarization_3A_curves": 64,
+  "all_h2_protocol_cells_present": true,
+  "all_polarization_cycles_present": true
+}
