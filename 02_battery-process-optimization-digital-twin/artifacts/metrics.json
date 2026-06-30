@@ -1,0 +1,15 @@
+{
+  "n_lots": 480,
+  "mean_yield_pct": 98.28137863279777,
+  "model_r2": 0.9350002492666016,
+  "thickness_mean_um": 81.91573139509315,
+  "thickness_sd_um": 1.9562928147720378,
+  "Cp": 0.34078061404337967,
+  "Cpk": 0.3264220605810115,
+  "yield_3sigma_LCL_pct": 96.15289438826268,
+  "yield_3sigma_UCL_pct": 100.40986287733286,
+  "yield_points_outside_3sigma": 5,
+  "recommended_grid_points": 21,
+  "grid_points": 25,
+  "seed": 260829
+}
