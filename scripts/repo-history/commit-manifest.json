@@ -69,6 +69,6 @@
     { "day": 165, "time": "16:14:00", "message": "feat(01-h2-feed): add publication reconciliation and release manifest", "paths": ["01_green-hydrogen-mini-feed/publication_validation/reconcile_preprint_v2.py", "01_green-hydrogen-mini-feed/artifacts/preprint_v2_reconciliation.json", "01_green-hydrogen-mini-feed/artifacts/publication_release_manifest.json", "01_green-hydrogen-mini-feed/artifacts/publication_clean_environment.json", "01_green-hydrogen-mini-feed/artifacts/publication_claim_ledger.csv"] },
 
     { "day": 175, "time": "09:33:00", "message": "docs: document repository history narrative and rebuild tooling", "paths": ["docs/REPOSITORY_HISTORY.md", "scripts/repo-history"] },
-    { "day": 180, "time": "17:22:00", "message": "docs: refresh track README with maturity matrix and reproduction guide", "paths": ["README.md"] }
+    { "day": 180, "time": "17:22:00", "message": "docs: refresh track README with maturity matrix and reproduction guide", "paths": ["README.md"], "contentFrom": "scripts/repo-history/assets/README.full.md" }
   ]
 }
