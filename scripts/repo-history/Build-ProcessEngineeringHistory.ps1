@@ -154,13 +154,17 @@ foreach ($entry in $manifest.commits) {
         $when = $when.Date.AddHours([int]$parts[0]).AddMinutes([int]$parts[1]).AddSeconds([int]$parts[2])
     }
 
-    if ($entry.contentFrom) {
+    if (($entry.PSObject.Properties.Name -contains 'contentFrom') -and $entry.contentFrom) {
         $sourcePath = Join-Path $repoRoot $entry.contentFrom
         if (-not (Test-Path -LiteralPath $sourcePath)) {
             throw "contentFrom not found: $($entry.contentFrom)"
         }
         foreach ($rel in @($entry.paths)) {
             $destPath = Join-Path $repoRoot $rel
+            $backupPath = "$destPath.__history_backup__"
+            if (Test-Path -LiteralPath $destPath) {
+                Copy-Item -LiteralPath $destPath -Destination $backupPath -Force
+            }
             $destDir = Split-Path -Parent $destPath
             if ($destDir -and -not (Test-Path -LiteralPath $destDir)) {
                 New-Item -ItemType Directory -Force -Path $destDir | Out-Null
@@ -173,6 +177,14 @@ foreach ($entry in $manifest.commits) {
     $ok = Invoke-DatedCommit -RepoRoot $repoRoot -When $when -Message $entry.message -Files $files
     if ($ok) { $made++ } else { $skipped++ }
 }
+
+# Restore files temporarily replaced by contentFrom staging
+Get-ChildItem -Path $repoRoot -Recurse -Filter "*.md.__history_backup__" -File -ErrorAction SilentlyContinue |
+    ForEach-Object {
+        $original = $_.FullName -replace '\.__history_backup__$',''
+        Copy-Item -LiteralPath $_.FullName -Destination $original -Force
+        Remove-Item -LiteralPath $_.FullName -Force
+    }
 
 if ($DryRun) {
     Write-Host "Dry run complete. Would create ~$made commits ($skipped skipped)." -ForegroundColor Yellow
