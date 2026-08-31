@@ -14,14 +14,14 @@ The low Cpk is intentionally retained: the simulated process is not capable agai
 ## Validation
 `tests/run_checks.py` passed **6/6** checks: deterministic generation, physical response ranges, R² signal-recovery threshold, adverse-corner comparison, independent Cp/Cpk formula reconciliation, and a zero-variance negative case. A separate pytest invocation timed out at the MCP command layer and is not counted as a pass. The build itself completed and exported metrics, model coefficients, operating-window and Pareto tables, plus two figures.
 
-## Recruiter-readable artifacts
+## Summary artifacts
 - `figures/process_window.png`: defect response across oven temperature and line speed.
 - `figures/yield_control_chart.png`: lot-level synthetic yield with 3-sigma limits.
 - `artifacts/metrics.json`: exact validated metrics.
 - `docs/manufacturing_controls.md`: PFMEA/control-plan/reaction-plan/work-instruction excerpts.
 
 ## Limitations
-This is a simulated portfolio case, not commercial lithium-ion manufacturing ownership. Numerical ranges, specifications and defect coefficients are analyst-created. No measurement-system analysis, electrochemical cell-performance response, real DOE randomization/blocking, equipment dynamics or plant economics are represented. The fitted model demonstrates method recovery on a known synthetic response surface; it does not prove predictive performance on a factory line.
+This is a simulated research case, not commercial lithium-ion manufacturing ownership. Numerical ranges, specifications and defect coefficients are analyst-created. No measurement-system analysis, electrochemical cell-performance response, real DOE randomization/blocking, equipment dynamics or plant economics are represented. The fitted model demonstrates method recovery on a known synthetic response surface; it does not prove predictive performance on a factory line.
 
 ## Recommendation
 For a real deployment, first establish measurement-system capability and real CTQ specifications, then design a randomized/block-aware DOE around the physically safe operating region. The synthetic case specifically flags thickness variation as the dominant capability problem because Cpk is only 0.3264 under the illustrative limits.

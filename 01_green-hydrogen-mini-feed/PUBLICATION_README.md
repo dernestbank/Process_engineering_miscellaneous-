@@ -6,7 +6,7 @@
 Older drafts are historical and are not release candidates.
 
 ## Status
-- Portfolio Evidence Gate: PASSED.
+- Validation Gate: PASSED.
 - Publication Quality Gate: NOT YET PASSED.
 - Technical manuscript reconciliation: 29/29 checks passed.
 - Core tests: 27/27 passed in normal and clean standard-library Python environments.
@@ -72,7 +72,7 @@ The exact-basis CoolProp result is an independent validation layer and is intent
 ## Claim policy
 A result should not appear in a public abstract, conclusion, CV bullet, or application statement unless it is represented in `artifacts/publication_claim_ledger.csv`.
 
-The following original portfolio outputs are explicitly **not** publication headline claims:
+The following original screening outputs are explicitly **not** publication headline claims:
 - 2.209 MW as a dedicated electrolyzer cooling duty;
 - 184.1 m2 as a validated cooling heat-exchanger design;
 - 0.515 m separator diameter as a rigorous separator design;

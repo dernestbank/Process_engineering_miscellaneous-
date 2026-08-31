@@ -18,7 +18,7 @@ The public Rieth benchmark was designed to address this limitation. Its document
 - the same 41 XMEAS + 11 XMV process-variable structure;
 - CC0 / public-domain dataset status through Harvard Dataverse.
 
-## Why this matters for this portfolio
+## Why this matters for this study
 A detector can look excellent or poor on a single fault realization because of stochastic process variation. Repeated independent simulations allow:
 - distribution of post-fault detection rates;
 - distribution of detection delay;

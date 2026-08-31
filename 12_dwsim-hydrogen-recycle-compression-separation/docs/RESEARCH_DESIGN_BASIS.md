@@ -6,7 +6,7 @@ How do purge fraction, recycle ratio and compression pressure affect hydrogen re
 ## Public-source context
 The U.S. Department of Energy notes that gaseous hydrogen is commonly produced at relatively low pressure, around 20–30 bar, and often requires compression before transport. DOE identifies reciprocating/diaphragm compressors as common high-pressure choices and centrifugal compressors as high-throughput choices for more moderate compression ratios.
 
-## Portfolio first case
+## Initial case
 Use a synthetic hydrogen-rich gas with:
 - H2: 85 mol%
 - CH4: 8 mol%

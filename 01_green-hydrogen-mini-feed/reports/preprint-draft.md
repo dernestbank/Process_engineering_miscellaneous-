@@ -4,7 +4,7 @@
 
 **Document status:** Internal publication-quality draft, 2026-08-30  
 **Publication Quality Gate:** NOT YET PASSED  
-**Project boundary:** Independent portfolio engineering case study. No vendor design, EPC authority, construction issue, code certification, bankable feasibility, or operating-plant claim.
+**Project boundary:** Independent engineering case study. No vendor design, EPC authority, construction issue, code certification, bankable feasibility, or operating-plant claim.
 
 ## Abstract
 Early-stage green-hydrogen studies often combine public electrolyzer performance targets with project-specific balance-of-plant assumptions, but the distinction between source-derived technology benchmarks, screening calculations, and independently validated engineering quantities can become unclear. This case study develops a reproducible screening mini-FEED workflow for a nominal 3,000 kg/day proton-exchange-membrane (PEM) water-electrolysis facility and audits its own engineering limits. The workflow integrates electrolysis stoichiometry, preliminary water handling, hydrogen compression, process-safety documentation, and discounted lifecycle hydrogen-cost screening. Public U.S. Department of Energy PEM technology status/target combinations are kept separate from project-authored installation, availability, electricity-price, and equipment assumptions. The original constant-property three-stage hydrogen-compression screen for 31 to 351 bar predicted 1.3059 kWh/kg H2. An independent CoolProp 8.0.0 real-fluid calculation on the exact same staging, intercooling, and efficiency basis predicted 1.3986 kWh/kg, 7.10% higher, while a separate Peng–Robinson DWSIM comparison on a matched 20-to-200-bar basis differed from the simplified equation by 2.23%. A discounted 20-year lifecycle model exactly reproduces the original annualized-cost result when degradation and replacements are disabled. At the DOE 2026-target technology combination and a project scenario electricity price of USD 0.03/kWh, adding one screened stack replacement increases modeled LCOH from USD 1.9446 to 1.9748/kg, and adding the DOE degradation trajectory increases it to USD 2.0383/kg. A seeded 2,000-point Latin-hypercube exploration of declared technology/economic bounds gives a sampled LCOH median of USD 3.843/kg and a 5th–95th sampled range of USD 2.117–5.498/kg; these are design-space statistics, not probabilistic confidence intervals. Electricity price is the dominant monotonic driver within the chosen ranges. The study demonstrates a reproducibility and verification framework rather than a bankable cost estimate, and it identifies several original screening results—including a system electrical-minus-LHV quantity and associated heat-exchanger area—as insufficiently validated for publication-level design claims.
@@ -85,7 +85,7 @@ P_system = m_dot_H2 × SEC.
 
 At 125 kg/h and 51 kWh/kg H2, the screening electrical input is 6.375 MW.
 
-The original portfolio model subtracted hydrogen lower-heating-value energy from this system electrical input and reported 2.209 MW as “preliminary heat rejection.” The publication audit corrects that interpretation. Because the DOE SEC is a **system-level** benchmark and the target table does not define a product-delivery pressure that allows precise allocation of all auxiliary loads, the electrical-minus-LHV difference is retained only as a **system-level non-H2 energy upper-bound screen**. It is not treated as a validated electrolyzer cooling duty.
+The original screening model subtracted hydrogen lower-heating-value energy from this system electrical input and reported 2.209 MW as “preliminary heat rejection.” The publication audit corrects that interpretation. Because the DOE SEC is a **system-level** benchmark and the target table does not define a product-delivery pressure that allows precise allocation of all auxiliary loads, the electrical-minus-LHV difference is retained only as a **system-level non-H2 energy upper-bound screen**. It is not treated as a validated electrolyzer cooling duty.
 
 Consequently, the original 184.1 m2 heat-exchanger area derived from that quantity is supplemental only and is excluded from headline conclusions.
 
@@ -105,7 +105,7 @@ For the original 31-to-351-bar case, the screen gives:
 A same-basis ideal-isothermal lower-bound calculation gives 0.87057 kWh/kg H2, so the modeled screen is 1.50 times the thermodynamic minimum. The lower bound is a physical sanity check, not a prediction of commercial compressor performance.
 
 ### 3.4 Water pump and separator screens
-The original water pump and hydrogen separator calculations are retained as preliminary portfolio calculations but are not central publication results. The pump is a hydraulic screen based on a specified head and efficiency. The separator diameter is a gas-disengagement screen based on an assumed superficial-gas-velocity limit. Neither calculation constitutes vendor sizing, mechanical design, relief design, or rigorous droplet-separation validation.
+The original water pump and hydrogen separator calculations are retained as preliminary screening calculations but are not central publication results. The pump is a hydraulic screen based on a specified head and efficiency. The separator diameter is a gas-disengagement screen based on an assumed superficial-gas-velocity limit. Neither calculation constitutes vendor sizing, mechanical design, relief design, or rigorous droplet-separation validation.
 
 ---
 
@@ -326,7 +326,7 @@ A real project would require current jurisdiction-specific code identification, 
 ## 9. Discussion
 
 ### 9.1 What the validation changes
-The publication audit materially changes the interpretation of the original portfolio package.
+The publication audit materially changes the interpretation of the original screening package.
 
 First, the actual-basis CoolProp comparison shows that the constant-(k) compressor equation is useful for screening but underpredicts work by approximately 7.1% on the selected high-pressure case. That discrepancy is small enough for the predeclared screening agreement criterion but large enough that a detailed design or economic model should use a real-fluid method or vendor map.
 

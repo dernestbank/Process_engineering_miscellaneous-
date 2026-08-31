@@ -6,7 +6,7 @@ What column design and heat-integration choices minimize energy while meeting a 
 ## Battery-manufacturing relevance
 Argonne identifies NMP drying and solvent recovery as energy- and equipment-intensive parts of conventional cathode manufacturing. Its technical/economic work compares NMP and water-based electrode processing and reports substantial potential savings from eliminating NMP recovery equipment.
 
-## Portfolio modeling choice
+## Modeling choice
 Use a binary NMP-water recovery case as the first rigorous DWSIM model. This isolates thermodynamics and separation design from full dryer airflow, VOC control, adsorption and plant safety systems.
 
 ## Initial synthetic feed
@@ -22,7 +22,7 @@ These values are synthetic and will be sensitivity variables, not claims about a
 ## Candidate product objective
 - NMP-rich bottoms: >=99 wt% NMP screening target
 - NMP recovery: >=95% screening target
-These are engineering portfolio targets to test feasibility, not published battery-plant specifications.
+These are engineering study targets to test feasibility, not published battery-plant specifications.
 
 ## Thermodynamics
 The live DWSIM 10.2.3 MCP capability survey confirms both `N-methyl-2-pyrrolidone` and `Water` in the compound database, plus NRTL and UNIQUAC property packages and a DistillationColumn unit operation. This verifies software availability but not binary interaction quality. The next gate is to inspect/validate NMP-water VLE behavior and interaction parameters before accepting a rigorous column result; otherwise use a clearly labeled approximation.

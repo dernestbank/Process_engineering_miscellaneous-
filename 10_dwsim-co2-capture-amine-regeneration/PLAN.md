@@ -20,14 +20,14 @@
 - [ ] Re-run from clean inputs and record limitations.
 
 ## Phase 3 Evidence
-- [ ] Create recruiter-readable flowsheet/figure.
+- [ ] Create summary flowsheet/figure.
 - [ ] Complete technical memo.
 - [ ] Populate EVIDENCE.md with exact validated metrics.
-- [ ] Add interview explanations and resume-safe bullets.
+- [ ] Add concise technical summaries and validated findings.
 
 ## Promotion gate
 - [ ] Real DWSIM case solves reproducibly.
 - [ ] Validation passed.
-- [ ] Recruiter-readable artifact complete.
+- [ ] Summary artifact complete.
 - [ ] Technical memo complete.
 - [ ] Evidence boundary preserved.

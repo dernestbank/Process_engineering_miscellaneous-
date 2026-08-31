@@ -1,6 +1,6 @@
 # Process Engineering Research Track
 
-Portfolio evidence for process design, manufacturing analytics, fault detection, electrochemical testing, process safety, controls, heat integration, DOE/tech-transfer, and DWSIM automation.
+Research work for process design, manufacturing analytics, fault detection, electrochemical testing, process safety, controls, heat integration, DOE/tech-transfer, and DWSIM automation.
 
 This repository is organized as **independent project folders** with shared conventions: `About.md` → `PLAN.md` → `STATUS.md` → `EVIDENCE.md`, plus reproducible `src/`, `data/`, `artifacts/`, and `reports/` where applicable.
 
@@ -41,7 +41,7 @@ DWSIM extension backlog: projects 10–12. See [DWSIM_PROJECT_ROADMAP.md](DWSIM_
 
 ## Reproducing work
 
-Each project with runnable code includes its own `README.md` and validation entry points (typically `tests/`). Use a project-local virtual environment; repository `.gitignore` excludes `.venv/`, caches, and agent scratch directories.
+Each project with runnable code includes its own `README.md` and validation entry points (typically `tests/`). Use a project-local virtual environment; repository `.gitignore` excludes `.venv/`, caches, and local scratch directories.
 
 ```powershell
 cd 01_green-hydrogen-mini-feed
@@ -54,9 +54,5 @@ python -m pytest tests/
 ## Evidence boundaries
 
 - Synthetic and public data are labeled in project `SOURCE_SPEC.md` / `references/SOURCES.md`.
-- Resume-ready claims belong only in `EVIDENCE.md` after validation gates pass.
+- Validated claims belong only in `EVIDENCE.md` after validation gates pass.
 - DWSIM MCP capabilities are verified experimentally; failed cases are preserved.
-
-## Repository history
-
-Commit history is organized around research milestones (design basis → implementation → validation → artifacts → reports). See [docs/REPOSITORY_HISTORY.md](docs/REPOSITORY_HISTORY.md).

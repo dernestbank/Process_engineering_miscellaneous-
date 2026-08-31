@@ -11,7 +11,7 @@ Generic hydrogen-rich recycle loop with separator, purge, recycle and staged com
 - compressor/intercooler duty results
 - independent compression-energy check
 - failed/non-converged case
-- recruiter-readable PFD and technical memo
+- summary PFD and technical memo
 
 ## Boundary
 The case is designed to demonstrate hydrogen handling and process-systems reasoning without reproducing a specific industrial unit.

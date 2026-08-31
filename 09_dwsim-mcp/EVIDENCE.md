@@ -5,15 +5,12 @@ track: Process Engineering
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Evidence Record
 
 ## Current status
-NOT RESUME-READY.
-
-## Target roles
-process-design/EPC roles, hydrogen/energy R&D, process-systems engineering, digital engineering, technical software/FDE and AI-enabled engineering roles.
+NOT VALIDATED.
 
 ## Evidence boundary
 first verify the actual automation API/interface available in the installed DWSIM version. Do not invent MCP tools around capabilities that DWSIM does not expose. Label experimental features honestly.
@@ -21,7 +18,7 @@ first verify the actual automation API/interface available in the installed DWSI
 ## Verified outputs
 - [ ] Core implementation
 - [ ] Validation
-- [ ] Recruiter-readable visual/artifact
+- [ ] Summary visual/artifact
 - [ ] Technical memo
 - [ ] Reproducible setup
 - [ ] Public repo/demo
@@ -31,17 +28,17 @@ first verify the actual automation API/interface available in the installed DWSI
 |---|---:|---|---|
 | TBD | TBD | TBD | TBD |
 
-## Resume-safe bullets
+## Validated findings
 - TBD
 - TBD
 
-## ATS keywords unlocked
+## Implemented technical capabilities
 DWSIM, process simulation automation, process systems engineering, engineering software integration, scenario analysis, sensitivity analysis, mass and energy balances, agentic AI, MCP, Python/.NET integration where actually used, validation, technical automation.
 
-## 30-second interview explanation
+## Concise summary
 TBD
 
-## 2-minute technical explanation
+## Technical summary
 TBD
 
 ## Limitations

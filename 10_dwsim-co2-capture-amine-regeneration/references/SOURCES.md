@@ -29,4 +29,4 @@
    - Use: benchmark for the level of thermodynamic parameterization/validation required for rigorous MEA-H2O-CO2 process modeling.
 
 ## Boundary
-The actual DWSIM portfolio feed composition and solvent basis are synthetic simplifications. Public sources guide ranges and decision variables; they are not represented as a validated commercial capture design.
+The DWSIM feed composition and solvent basis are synthetic study assumptions. Public sources guide ranges and decision variables; they are not represented as a validated commercial capture design.

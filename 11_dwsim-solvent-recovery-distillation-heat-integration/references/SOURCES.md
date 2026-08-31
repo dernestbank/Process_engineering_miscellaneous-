@@ -25,4 +25,4 @@
    - Use: official guidance to use NRTL/UNIQUAC for polar non-ideal mixtures and independently verify property-package predictions.
 
 ## Boundary
-Feed composition and purity targets are synthetic portfolio assumptions until a more specific public process basis is selected.
+Feed composition and purity targets are synthetic screening assumptions until a more specific public process basis is selected.

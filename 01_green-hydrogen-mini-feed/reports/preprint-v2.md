@@ -12,7 +12,7 @@ Early-stage hydrogen studies often combine public electrolyzer targets with proj
 
 The original three-stage constant-(k) hydrogen-compression screen, from 31 to 351 bar(abs) with ideal intercooling to 313.15 K and 75% isentropic efficiency, predicts 1.3059 kWh kg⁻¹ H₂. An independent CoolProp 8.0.0 real-fluid calculation on the identical staging basis predicts 1.3986 kWh kg⁻¹, 7.10% higher. A separate Peng–Robinson DWSIM validation on a matched 20-to-200-bar case differs from the simplified equation by 2.23%, while a deliberately misconfigured DWSIM case demonstrates that solver convergence alone is insufficient for process validity. A discounted 20-year lifecycle model reproduces the original annualized LCOH exactly when degradation and stack replacement are disabled. Under the U.S. DOE 2026-target PEM technology combination and a project scenario electricity price of USD 0.03 kWh⁻¹, one screened stack replacement increases modeled LCOH from USD 1.9446 to 1.9748 kg⁻¹ H₂, and adding the DOE degradation trajectory increases it to USD 2.0383 kg⁻¹. A deterministic 2,000-point Latin-hypercube exploration of declared technology/economic bounds gives a sampled median of USD 3.843 kg⁻¹ and a sampled 5th–95th range of USD 2.117–5.498 kg⁻¹; these are design-space statistics, not probability intervals. Electricity price is the dominant monotonic driver within the selected ranges.
 
-The publication audit also removes unsupported interpretations from the original portfolio version: electrical input minus hydrogen LHV is retained only as a system-level non-H₂ energy screen, not a validated cooling duty, and the associated heat-exchanger and separator sizes are supplemental. The resulting package demonstrates how a preliminary hydrogen mini-FEED can be made auditable without presenting screening calculations as detailed engineering.
+The publication audit also removes unsupported interpretations from the original screening version: electrical input minus hydrogen LHV is retained only as a system-level non-H₂ energy screen, not a validated cooling duty, and the associated heat-exchanger and separator sizes are supplemental. The resulting package demonstrates how a preliminary hydrogen mini-FEED can be made auditable without presenting screening calculations as detailed engineering.
 
 **Keywords:** PEM electrolysis; green hydrogen; mini-FEED; balance of plant; hydrogen compression; techno-economic analysis; degradation; verification and validation; reproducibility; sensitivity analysis
 
@@ -76,7 +76,8 @@ dot m_{H_2}=3000 mathrm{kg,d^{-1}}=125 mathrm{kg,h^{-1}}.
 For
 
 [
-2H_2O ightarrow 2H_2 + O_2,
+2H_2O
+ightarrow 2H_2 + O_2,
 ]
 
 the stoichiometric screening flows are:
@@ -149,7 +150,7 @@ At 125 kg h⁻¹ and 51 kWh kg⁻¹ H₂,
 P_s=6.375 mathrm{MW}.
 ]
 
-The original portfolio version also computed
+The original screening version also computed
 
 [
 P_s-dot m_{H_2}LHV_{H_2}=2.209 mathrm{MW}.
@@ -164,7 +165,8 @@ Therefore the original 184.1 m² heat-exchanger screen derived from this energy 
 For (N) equal-ratio stages,
 
 [
-r_s=left(rac{P_2}{P_1}ight)^{1/N}.
+r_s=left(rac{P_2}{P_1}
+ight)^{1/N}.
 ]
 
 The constant-(k), ideal-gas, ideal-intercooling specific work is
@@ -460,7 +462,7 @@ The current standards context includes:
 
 ISO lists ISO 22734:2019 as withdrawn and ISO 22734-1:2025 as the current published standard. NFPA 2:2026 includes dedicated hydrogen-generation-system provisions.
 
-The PFD/P&ID-level drawing, HAZOP screen, controls narrative, and PSSR checklist in the portfolio package demonstrate only preliminary process-safety thinking.
+The PFD/P&ID-level drawing, HAZOP screen, controls narrative, and PSSR checklist in the screening package demonstrate only preliminary process-safety thinking.
 
 This study does not claim:
 

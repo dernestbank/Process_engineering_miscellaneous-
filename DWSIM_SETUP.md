@@ -41,13 +41,13 @@ DWSIM 10 includes an official MCP server in tools/DWSIM.MCPServer, built on the 
 - authenticated health route: PASS
 - real flowsheet create/solve/result/save/close smoke test: PASS
 
-The earlier 27-tool assumption is superseded by the live 10.2 image, which exposes 28 tools. The portfolio project integrates and validates the official server rather than inventing a redundant MCP implementation.
+The earlier 27-tool assumption is superseded by the live 10.2 image, which exposes 28 tools. The research project integrates and validates the official server rather than inventing a redundant MCP implementation.
 
 ## Storage decision
-Keep application binaries, source, installers, backups and simulation cases under D:\Apps\DWSIM to minimize C: usage. Portfolio evidence remains in the Obsidian project workspace and should link to simulation files rather than duplicating large binaries.
+Keep application binaries, source, installers, backups and simulation cases under D:\Apps\DWSIM to minimize C: usage. Research work remains in the Obsidian project workspace and should link to simulation files rather than duplicating large binaries.
 
 ## Safety / evidence boundary
 - Never use private employer flowsheets or operating data.
-- Build portfolio simulations from public, synthetic or literature-derived design bases.
+- Build research simulations from public, synthetic or literature-derived design bases.
 - DWSIM outputs are approximate engineering simulation results and require independent reconciliation before evidence promotion.
 - Preserve failed convergence cases when they teach a real modeling limitation.

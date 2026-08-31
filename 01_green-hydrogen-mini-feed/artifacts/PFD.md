@@ -21,4 +21,4 @@ flowchart LR
 - Product basis: 125 kg/h H2 at nameplate.
 - Compressor screening case: 31 to 351 bar absolute, three stages.
 - Oxygen disposition and detailed water-treatment reject handling remain open design items.
-- Preliminary portfolio PFD only; not an issued-for-construction drawing.
+- Preliminary preliminary PFD only; not an issued-for-construction drawing.

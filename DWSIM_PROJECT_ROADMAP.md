@@ -1,6 +1,6 @@
 # DWSIM Process Engineering Roadmap
 
-## Role in the current priority sprint
+## Role in the current research program
 DWSIM is now a shared simulation platform for the Process Engineering track. It does not replace project-specific validation or automatically make a project complete.
 
 ### Existing priority projects to upgrade
@@ -14,7 +14,6 @@ DWSIM is now a shared simulation platform for the Process Engineering track. It 
 ### 10. CO2 Capture and Amine Regeneration
 - Absorber/stripper process design and solvent/energy sensitivity.
 - Evidence: mass balance, CO2 capture rate, reboiler duty, solvent circulation sensitivity, convergence envelope and energy-reduction options.
-- Strong for process design, decarbonization, EPC and energy-transition roles.
 
 ### 11. Solvent Recovery Distillation and Heat Integration
 - Synthetic solvent recovery train with rigorous distillation and heat-exchanger integration.
@@ -34,5 +33,5 @@ DWSIM is now a shared simulation platform for the Process Engineering track. It 
 - Extractive distillation and solvent selection
 - Waste-heat recovery / utility optimization
 
-## Portfolio discipline
-Only projects 1-5 above are part of the current Process Engineering priority five. Projects 10-12 are initialized as a DWSIM extension backlog and should not displace completion of the 25-project sprint unless explicitly reprioritized.
+## Research discipline
+Projects 1-5 are the current Process Engineering priorities. Projects 10-12 remain a DWSIM extension backlog and should be advanced only when the active validation work is complete or priorities are explicitly changed.

@@ -29,7 +29,7 @@ Not claimed:
 - separation-distance calculation;
 - relief-system or fire-protection design.
 
-## Consequence for the portfolio P&ID / HAZOP
+## Consequence for the preliminary P&ID / HAZOP
 The existing P&ID-level drawing, HAZOP screen and PSSR checklist are **process-safety-thinking artifacts**, not code-reviewed design documents.
 
 Before any construction/design claim, a real project would require at minimum:

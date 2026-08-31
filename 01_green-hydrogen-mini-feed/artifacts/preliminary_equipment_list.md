@@ -14,4 +14,4 @@
 | TK-101 | Product storage / battery limit | 350-bar class; inventory/storage sizing outside scope | Boundary |
 
 ## Boundary
-Functional screening only. Materials, pressure-vessel mechanical design, relief sizing, vendor margins, rotating-equipment curves and code certification are outside the portfolio mini-FEED boundary.
+Functional screening only. Materials, pressure-vessel mechanical design, relief sizing, vendor margins, rotating-equipment curves and code certification are outside the screening mini-FEED boundary.

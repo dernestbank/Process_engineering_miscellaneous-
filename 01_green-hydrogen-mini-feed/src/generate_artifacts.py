@@ -61,7 +61,7 @@ text {{ font-family: Arial, sans-serif; fill: #111; }}
 </style>
 <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#222"/></marker></defs>
 <text x="50" y="55" class="h">3,000 kg/day PEM Green Hydrogen Mini-FEED</text>
-<text x="50" y="88" class="s">Validated screening case; DOE 2026 target benchmark + explicit portfolio assumptions</text>
+<text x="50" y="88" class="s">Validated screening case; DOE 2026 target benchmark + explicit screening assumptions</text>
 <rect x="55" y="150" width="250" height="135" class="box"/>
 <text x="80" y="188" class="k">DI Water / P-101</text>
 <text x="80" y="225" class="v">{r['design_makeup_water_kg_h']:.1f} kg/h</text>

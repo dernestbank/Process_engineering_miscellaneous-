@@ -1,7 +1,7 @@
 # Evidence Record
 
 ## Current status
-NOT RESUME-READY.
+NOT VALIDATED.
 
 ## Verified today
 Research basis, scenario definition and Docker/MCP capability only.
@@ -13,7 +13,7 @@ Research basis, scenario definition and Docker/MCP capability only.
 - independent compressor-duty reconciliation
 - purge/pressure sensitivity
 - failed/non-converged case
-- recruiter-readable PFD/plot and technical memo
+- summary PFD/plot and technical memo
 
-## Resume-safe bullets
+## Validated findings
 Withheld until evidence gate passes.

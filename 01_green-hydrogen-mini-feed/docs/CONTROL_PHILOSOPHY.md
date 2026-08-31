@@ -15,4 +15,4 @@
 - Compressor protection functions include vendor-required high-temperature, vibration and pressure limits.
 
 ## Safeguard philosophy
-Hydrogen detection, ventilation status, oxygen/hydrogen cross-contamination monitoring, emergency isolation and package shutdown logic must follow vendor documentation and the applicable approved code basis. Exact setpoints, voting, SIL allocation and cause/effect logic are deliberately not asserted in this portfolio screening case.
+Hydrogen detection, ventilation status, oxygen/hydrogen cross-contamination monitoring, emergency isolation and package shutdown logic must follow vendor documentation and the applicable approved code basis. Exact setpoints, voting, SIL allocation and cause/effect logic are deliberately not asserted in this screening case.

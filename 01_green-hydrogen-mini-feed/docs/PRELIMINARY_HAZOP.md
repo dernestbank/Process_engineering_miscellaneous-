@@ -1,6 +1,6 @@
 # Preliminary HAZOP / Safeguards Screening
 
-This table is a portfolio screening artifact, not a formal multidisciplinary HAZOP or LOPA.
+This table is a screening artifact, not a formal multidisciplinary HAZOP or LOPA.
 
 | Node | Deviation | Example causes | Consequence | Existing / proposed safeguard concept | Follow-up |
 |---|---|---|---|---|---|

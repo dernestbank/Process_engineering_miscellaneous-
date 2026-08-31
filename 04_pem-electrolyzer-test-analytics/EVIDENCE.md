@@ -5,15 +5,12 @@ track: Process Engineering
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Evidence Record
 
 ## Current status
-NOT RESUME-READY.
-
-## Target roles
-Electric Hydrogen, AIRCO, BGS, Linde and electrochemical/hydrogen R&D roles.
+NOT VALIDATED.
 
 ## Evidence boundary
 public-data validation project, not proprietary stack-test ownership.
@@ -21,7 +18,7 @@ public-data validation project, not proprietary stack-test ownership.
 ## Verified outputs
 - [ ] Core implementation
 - [ ] Validation
-- [ ] Recruiter-readable visual/artifact
+- [ ] Summary visual/artifact
 - [ ] Technical memo
 - [ ] Reproducible setup
 - [ ] Public repo/demo
@@ -31,17 +28,17 @@ public-data validation project, not proprietary stack-test ownership.
 |---|---:|---|---|
 | TBD | TBD | TBD | TBD |
 
-## Resume-safe bullets
+## Validated findings
 - TBD
 - TBD
 
-## ATS keywords unlocked
+## Implemented technical capabilities
 TBD after implementation.
 
-## 30-second interview explanation
+## Concise summary
 TBD
 
-## 2-minute technical explanation
+## Technical summary
 TBD
 
 ## Limitations

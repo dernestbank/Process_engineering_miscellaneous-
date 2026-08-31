@@ -5,15 +5,12 @@ track: Process Engineering
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Evidence Record
 
 ## Current status
-NOT RESUME-READY.
-
-## Target roles
-Johnson Matthey, Ecoservices, Linde, refinery/chemical/process-safety roles.
+NOT VALIDATED.
 
 ## Evidence boundary
 never claim plant HAZOP leadership, PHA facilitation or formal site MOC ownership from this project alone.
@@ -21,7 +18,7 @@ never claim plant HAZOP leadership, PHA facilitation or formal site MOC ownershi
 ## Verified outputs
 - [ ] Core implementation
 - [ ] Validation
-- [ ] Recruiter-readable visual/artifact
+- [ ] Summary visual/artifact
 - [ ] Technical memo
 - [ ] Reproducible setup
 - [ ] Public repo/demo
@@ -31,17 +28,17 @@ never claim plant HAZOP leadership, PHA facilitation or formal site MOC ownershi
 |---|---:|---|---|
 | TBD | TBD | TBD | TBD |
 
-## Resume-safe bullets
+## Validated findings
 - TBD
 - TBD
 
-## ATS keywords unlocked
+## Implemented technical capabilities
 TBD after implementation.
 
-## 30-second interview explanation
+## Concise summary
 TBD
 
-## 2-minute technical explanation
+## Technical summary
 TBD
 
 ## Limitations

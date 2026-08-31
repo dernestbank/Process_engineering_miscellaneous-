@@ -27,4 +27,4 @@
 - [ ] Mass balance passes.
 - [ ] Energy/recovery checks pass.
 - [ ] Sensitivity and failure evidence complete.
-- [ ] Recruiter artifact and memo complete.
+- [ ] Reviewer artifact and memo complete.

@@ -5,18 +5,17 @@ track: Process Engineering
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Source Specification
 
-Source plan: /Users/user/Documents/obsidian_vaults/obsi_course_notes/Proposals&Applications/Jobs/01Job_App_workspace/Certifications & Learning/Process Engineering Portfolio Sprint - 2026-08-26.md
 
 The block below is the project-specific scope of record.
 
 ## [ ] 1. Green Hydrogen Balance-of-Plant Mini-FEED Package
 **Type:** Engineering design package + calculations + drawings + supporting code.  
 **Primary targets:** Fluor, CRB, Dennis Group, Linde, Formosa and general EPC/process-design roles.  
-**Gap closed:** PFD/P&ID work, equipment sizing, datasheets, utilities, process deliverables, control philosophy, design-basis documentation.
+**Technical scope:** PFD/P&ID work, equipment sizing, datasheets, utilities, process deliverables, control philosophy, design-basis documentation.
 
 **Build scope:**
 - Basis of Design and assumptions

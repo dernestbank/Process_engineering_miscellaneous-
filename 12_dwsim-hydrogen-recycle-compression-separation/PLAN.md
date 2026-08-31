@@ -28,4 +28,4 @@
 - [ ] recycle and component balances pass
 - [ ] compression-energy reconciliation passes
 - [ ] sensitivity and failure evidence complete
-- [ ] recruiter artifact and memo complete
+- [ ] reviewer artifact and memo complete

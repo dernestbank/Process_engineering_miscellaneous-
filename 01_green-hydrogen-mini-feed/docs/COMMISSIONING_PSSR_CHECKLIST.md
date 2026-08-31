@@ -1,6 +1,6 @@
 # Commissioning and PSSR Checklist
 
-This is a portfolio pre-startup readiness artifact; it does not replace a site PSSR, commissioning plan, or applicable code requirements.
+This is a preliminary pre-startup readiness artifact; it does not replace a site PSSR, commissioning plan, or applicable code requirements.
 
 ## Design and documentation
 - [ ] Approved PFD/P&ID revision available at site.

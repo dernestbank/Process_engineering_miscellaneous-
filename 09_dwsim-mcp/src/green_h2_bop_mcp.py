@@ -3,7 +3,7 @@ import csv, json, os, pathlib, re, urllib.request
 URL=os.environ.get('DWSIM_MCP_URL','http://dwsim-mcp:5901/mcp')
 CASE='/workspace/hydrogen-compressor-valid-20to200bar.dwxmz'
 NEG_CASE='/workspace/hydrogen-compressor-negative-test.dwxmz'
-OUT=pathlib.Path(os.environ.get('PORTFOLIO_OUT','/portfolio'))
+OUT=pathlib.Path(os.environ.get('PROJECT_OUT','/project'))
 ART=OUT/'artifacts'; FIG=OUT/'figures'; ART.mkdir(exist_ok=True); FIG.mkdir(exist_ok=True)
 _counter=0
 

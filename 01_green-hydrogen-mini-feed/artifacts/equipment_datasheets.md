@@ -9,8 +9,8 @@ All values are screening-level unless explicitly sourced. Final equipment select
 | Configuration | 1 duty + 1 standby concept |
 | Normal mass flow | 1,293.75 kg/h |
 | Design flow factor | 1.20 |
-| Differential head basis | 40 m water (portfolio assumption) |
-| Pump efficiency basis | 70% (portfolio assumption) |
+| Differential head basis | 40 m water (screening assumption) |
+| Pump efficiency basis | 70% (screening assumption) |
 | Design volumetric flow | Calculated by src/mini_feed.py |
 | Shaft power | Calculated by src/mini_feed.py |
 | Materials | TBD after water-quality/vendor review |

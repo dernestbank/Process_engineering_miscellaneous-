@@ -1,4 +1,4 @@
-# Sample Manufacturing Controls — Synthetic Portfolio Case
+# Sample Manufacturing Controls — Synthetic Manufacturing Case
 
 These are illustrative quality-engineering documents for a simulated electrode coating/drying/calendering line. They are not copied from or approved for any commercial battery plant.
 

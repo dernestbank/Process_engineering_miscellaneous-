@@ -8,7 +8,7 @@ NETL describes post-combustion capture as separating dilute CO2 from low-pressur
 
 DOE/NETL pilot work uses absorber/stripper solvent systems and reports MEA as a baseline technology. National Carbon Capture Center testing reported MEA capture exceeding 90% in a coal-flue-gas slipstream. Modern projects continue to target higher capture and lower regeneration energy through solvent and heat-integration improvements.
 
-## Portfolio reference case
+## Reference case
 Use a synthetic coal-like flue gas rather than a proprietary plant stream:
 - CO2: 12.5 mol%
 - N2: 76.0 mol%
@@ -18,7 +18,7 @@ Use a synthetic coal-like flue gas rather than a proprietary plant stream:
 - temperature: 40 C after cooling
 - total dry/wet flow: selected for a 1 kmol/s-class screening basis and normalized in documentation
 
-This composition is a simplified portfolio case informed by NETL's published 13–15% post-combustion CO2 range, not a copied plant stream.
+This composition is a simplified research case informed by NETL's published 13–15% post-combustion CO2 range, not a copied plant stream.
 
 ## Capture target
 Initial target: 90% CO2 removal for the screening case because DOE/NCCC MEA testing provides a public >90% baseline. Later sensitivities may include 85%, 90%, 95% and 97%.

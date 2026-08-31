@@ -1,16 +1,16 @@
 # Technical Memo — Green Hydrogen Balance-of-Plant Mini-FEED
 
 ## 1. Purpose
-This independent portfolio case develops a preliminary balance-of-plant package for a 3,000 kg/day PEM hydrogen facility. The purpose is to demonstrate traceable process calculations, equipment screening, controls/safeguards thinking, and mini-FEED deliverables without implying vendor, employer, or detailed-design authority.
+This independent research case develops a preliminary balance-of-plant package for a 3,000 kg/day PEM hydrogen facility. The purpose is to demonstrate traceable process calculations, equipment screening, controls/safeguards thinking, and mini-FEED deliverables without implying vendor, employer, or detailed-design authority.
 
 ## 2. Basis and provenance
 - Nameplate hydrogen: 3,000 kg/day = 125 kg/h.
 - DOE 2026 PEM **system** energy target: 51 kWh/kg H2, used only as a public benchmark.
 - DOE 2026 uninstalled PEM **system** capital-cost target: USD 250/kW, used only as a benchmark scenario.
 - DOE notes the low-cost hydrogen target cases assume electricity around or below USD 0.03/kWh with high availability; USD 0.03/kWh is therefore the benchmark power-price case.
-- Portfolio assumptions: 90% availability, +15% water makeup, 31→351 bar(abs) three-stage compression, 75% isentropic efficiency, 40 m water-pump head, 70% pump efficiency, separator superficial-velocity limit 0.10 m/s, 1.8 installation factor, 2% fixed O&M, USD 2/m3 water, 8% discount rate and 20-year project life.
+- Screening assumptions: 90% availability, +15% water makeup, 31→351 bar(abs) three-stage compression, 75% isentropic efficiency, 40 m water-pump head, 70% pump efficiency, separator superficial-velocity limit 0.10 m/s, 1.8 installation factor, 2% fixed O&M, USD 2/m3 water, 8% discount rate and 20-year project life.
 
-DOE values are guideposts, not vendor guarantees. Portfolio assumptions are deliberately labeled and sensitivity-tested.
+DOE values are guideposts, not vendor guarantees. Screening assumptions are deliberately labeled and sensitivity-tested.
 
 ## 3. Method
 A Python 3.13.5 standard-library model calculates:
@@ -64,7 +64,7 @@ This screening demonstrates strong electricity-price sensitivity. It is not a ba
 - Control philosophy.
 - Preliminary HAZOP/safeguards table.
 - Commissioning/PSSR checklist.
-- One-page recruiter-readable SVG summary.
+- One-page summary SVG.
 - CSV summary and TEA sensitivity evidence.
 
 ## 7. Validation
@@ -83,7 +83,7 @@ The final validation runner executed **14 tests with 0 failures and 0 errors**. 
 - parseability of both SVG deliverables.
 
 ## 8. Limitations
-This is a portfolio screening mini-FEED, not detailed engineering. It excludes vendor stack curves, electrolyzer turndown/degradation modeling, water-treatment reject modeling, rigorous hydrogen real-gas compression, compressor CAPEX, storage/dryer vendor costs, pressure-vessel mechanical design, relief-device sizing, hazardous-area classification, SIL allocation, detailed EPC estimate, taxes, project-specific financing, permitting, and formal code compliance.
+This is a screening mini-FEED, not detailed engineering. It excludes vendor stack curves, electrolyzer turndown/degradation modeling, water-treatment reject modeling, rigorous hydrogen real-gas compression, compressor CAPEX, storage/dryer vendor costs, pressure-vessel mechanical design, relief-device sizing, hazardous-area classification, SIL allocation, detailed EPC estimate, taxes, project-specific financing, permitting, and formal code compliance.
 
 ## 9. Recommendation
-For portfolio use, the package is sufficient to support claims of preliminary process design, engineering calculations, equipment screening, process documentation, HAZOP/PSSR awareness and transparent TEA sensitivity. For an actual project, the next step would be vendor-data reconciliation and formal multidisciplinary design review rather than further refinement of the unsourced screening assumptions.
+For research use, the package is sufficient to support claims of preliminary process design, engineering calculations, equipment screening, process documentation, HAZOP/PSSR awareness and transparent TEA sensitivity. For an actual project, the next step would be vendor-data reconciliation and formal multidisciplinary design review rather than further refinement of the unsourced screening assumptions.

@@ -13,4 +13,4 @@
    - Use: actual compressor, separator, stream, solve and diagnostics capabilities.
 
 ## Boundary
-Feed composition, flow, purge fractions and 20-to-200 bar case are synthetic portfolio assumptions. DOE context informs technology relevance but is not the source of those exact scenario values.
+Feed composition, flow, purge fractions and 20-to-200 bar case are synthetic screening assumptions. DOE context informs technology relevance but is not the source of those exact scenario values.

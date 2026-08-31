@@ -19,7 +19,7 @@ text {{ font-family: Arial, sans-serif; fill: #111; }}
 </style>
 <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#111"/></marker></defs>
 <text x="45" y="48" class="title">P&amp;ID-Level Node: H2 Separation and Compression</text>
-<text x="45" y="78" class="sub">Portfolio screening schematic — not IFC; setpoints, SIL, relief sizing and code certification intentionally excluded</text>
+<text x="45" y="78" class="sub">Screening schematic — not IFC; setpoints, SIL, relief sizing and code certification intentionally excluded</text>
 
 <!-- process equipment -->
 <rect x="70" y="260" width="220" height="120" class="eq"/>

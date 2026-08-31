@@ -5,18 +5,17 @@ track: Process Engineering
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Source Specification
 
-Source plan: /Users/user/Documents/obsidian_vaults/obsi_course_notes/Proposals&Applications/Jobs/01Job_App_workspace/Certifications & Learning/Process Engineering Portfolio Sprint - 2026-08-26.md
 
 The block below is the project-specific scope of record.
 
 ## [ ] 9. DWSIM-MCP — Agentic Process Simulation & Engineering Automation
 **Type:** Software integration + process-simulation automation + engineering validation project.  
 **Primary targets:** process-design/EPC roles, hydrogen/energy R&D, process-systems engineering, digital engineering, technical software/FDE and AI-enabled engineering roles.  
-**Gap closed:** programmable process simulation, repeatable flowsheet execution, scenario automation, engineering-tool integration, structured result extraction, agentic workflows and reproducible technical reporting.
+**Technical scope:** programmable process simulation, repeatable flowsheet execution, scenario automation, engineering-tool integration, structured result extraction, agentic workflows and reproducible technical reporting.
 
 **Core concept:** build an MCP server that allows an AI agent to interact with a real DWSIM installation through a verified supported automation/interface route. The project should prove engineering usefulness, not merely expose generic software commands.
 
@@ -41,6 +40,6 @@ The block below is the project-specific scope of record.
 
 **Implementation boundary:** first verify the actual automation API/interface available in the installed DWSIM version. Do not invent MCP tools around capabilities that DWSIM does not expose. Label experimental features honestly.
 
-**Promotion evidence:** end-to-end demo against a real local DWSIM instance, reproducible setup, successful and failed-case tests, unit/schema validation, scenario outputs, engineering reconciliation checks and a recruiter-readable demo.
+**Promotion evidence:** end-to-end demo against a real local DWSIM instance, reproducible setup, successful and failed-case tests, unit/schema validation, scenario outputs, engineering reconciliation checks and a summary demo.
 
-**ATS unlocked after completion:** DWSIM, process simulation automation, process systems engineering, engineering software integration, scenario analysis, sensitivity analysis, mass and energy balances, agentic AI, MCP, Python/.NET integration where actually used, validation, technical automation.
+**Planned technical capabilities:** DWSIM, process simulation automation, process systems engineering, engineering software integration, scenario analysis, sensitivity analysis, mass and energy balances, agentic AI, MCP, Python/.NET integration where actually used, validation, technical automation.

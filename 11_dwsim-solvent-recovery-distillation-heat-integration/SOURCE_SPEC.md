@@ -14,4 +14,4 @@ NMP-water recovery, because it connects directly to battery-electrode manufactur
 - Condenser/reboiler duty results.
 - Heat-integration comparison.
 - At least one non-converged case and diagnostic.
-- Technical memo and recruiter-readable artifact.
+- Technical memo and summary artifact.

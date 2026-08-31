@@ -1,7 +1,7 @@
 # Technical Memo: Public PEM Electrolyzer Test and Performance Analytics
 
 **Date:** 2026-08-29  
-**Evidence status:** VALIDATED / RESUME-READY  
+**Evidence status:** VALIDATED
 **Boundary:** Public single-cell research-data analysis, not proprietary stack-test ownership.
 
 ## Executive summary

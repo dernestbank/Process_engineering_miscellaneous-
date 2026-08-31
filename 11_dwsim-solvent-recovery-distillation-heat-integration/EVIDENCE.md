@@ -1,7 +1,7 @@
 # Evidence Record
 
 ## Current status
-NOT RESUME-READY.
+NOT VALIDATED.
 
 ## Verified today
 Research scope and synthetic design basis only.
@@ -12,8 +12,8 @@ Research scope and synthetic design basis only.
 - validated recovery/purity
 - mass/energy reconciliation
 - sensitivity and non-convergence evidence
-- recruiter-readable PFD/plot
+- summary PFD/plot
 - technical memo
 
-## Resume-safe bullets
+## Validated findings
 Withheld until evidence gate passes.

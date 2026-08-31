@@ -146,3 +146,11 @@ node_modules/
 exports/local/
 artifacts/local/
 results/local/
+
+# === Private local workflow / repository maintenance ===
+AGENTS.md
+scripts/repo-history/
+docs/REPOSITORY_HISTORY.md
+.pub_clean/
+.venv_*/
+02_battery-process-optimization-digital-twin/src/update_status_files.py

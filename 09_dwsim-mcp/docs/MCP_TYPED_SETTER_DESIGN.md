@@ -130,7 +130,7 @@ A small typed tool surface is safer and easier to validate.
 6. Every configured run must return both solver status and physical-validity checks.
 
 ## Promotion rule
-Do not use the extension in portfolio evidence until each new typed tool has:
+Do not use the extension in research evidence until each new typed tool has:
 - unit tests;
 - one successful flowsheet integration test;
 - one invalid-input test;

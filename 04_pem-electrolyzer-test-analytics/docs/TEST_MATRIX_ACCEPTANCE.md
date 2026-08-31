@@ -45,4 +45,4 @@ This is a transparent semi-empirical regression. Coefficients are descriptive an
 - No random-row split.
 
 ## Failure policy
-Any failed acceptance check leaves EVIDENCE.md NOT RESUME-READY. A test may be revised only when there is an engineering/documentation reason; thresholds are not loosened merely to make a run pass.
+Any failed acceptance check leaves EVIDENCE.md NOT VALIDATED. A test may be revised only when there is an engineering/documentation reason; thresholds are not loosened merely to make a run pass.

@@ -5,24 +5,21 @@ track: Process Engineering
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # About
 
 ## Purpose
 DOE, SPC, Cp/Cpk, yield/process stability, PFMEA/control-plan exposure, statistical troubleshooting and ramp-up analytics.
 
-## Target roles
-Gotion, Panasonic Energy, LG Energy Solution, Sila and battery/process-manufacturing roles.
-
 ## Expected tools
 Python, pandas, scipy/statsmodels, scikit-learn, Plotly/Matplotlib; Excel optional.
 
 ## Evidence boundary
-never present this as commercial lithium-ion manufacturing ownership. Resume language must say portfolio/simulated manufacturing case unless real plant evidence is later added.
+never present this as commercial lithium-ion manufacturing ownership. Results must be described as a simulated manufacturing case unless plant data are later introduced and documented.
 
-## Hiring-manager test
-A reviewer should be able to identify the decision/question, trace inputs and assumptions, inspect a working method/model, see validation, understand the result in under 60 seconds, and probe the limitations in a technical interview.
+## Review criteria
+A technical reviewer should be able to identify the research question, trace inputs and assumptions, inspect the method, verify validation evidence, and understand the main limitations.
 
-## Publication model
-GitHub is an evidence host when appropriate. Code, engineering drawings, calculations, model exports, reports, datasets, validation artifacts, and documentation are all first-class evidence.
+## Research outputs
+Version control is used to preserve reproducible research outputs. Versioned outputs may include code, engineering drawings, calculations, model exports, reports, datasets, validation artifacts, and documentation.

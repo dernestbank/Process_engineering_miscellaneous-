@@ -1,6 +1,6 @@
 # P&ID-Level Node — Hydrogen Separation and Compression
 
-**Document type:** portfolio P&ID-level instrumentation narrative, not an IFC drawing.
+**Document type:** screening P&ID-level instrumentation narrative, not an IFC drawing.
 
 ## Node boundary
 From electrolyzer hydrogen outlet through V-101 hydrogen/water separator, product-polishing boundary, and three-stage K-101 compression to the 351 bar(abs) product header.
@@ -27,7 +27,7 @@ From electrolyzer hydrogen outlet through V-101 hydrogen/water separator, produc
 4. Header pressure control coordinates production/compression demand. Exact vendor recycle/minimum-flow logic is deliberately not specified.
 5. Each compression stage has pressure and temperature monitoring and interstage cooling. Vendor protection logic governs stage trips.
 6. PSHH-101, confirmed hydrogen detection, ventilation failure where applicable, vendor gas-quality trip, or ESD demand sends the package to the vendor-defined safe state.
-7. Relief valves, vent headers, hazardous-area classification, SIL allocation, setpoints, and voting are **not** sized or claimed in this portfolio case.
+7. Relief valves, vent headers, hazardous-area classification, SIL allocation, setpoints, and voting are **not** sized or claimed in this research case.
 
 ## Preliminary cause-and-effect matrix
 | Initiating condition | Alarm | Automatic protective action | Operator follow-up |

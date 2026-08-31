@@ -86,7 +86,7 @@ For each repeated POL_GEIS block:
 
 ### 6. Simple performance model
 Candidate model hierarchy:
-1. empirical polarization regression as the primary portfolio model;
+1. empirical polarization regression as the primary analysis model;
 2. physics-informed semi-empirical model only if it improves held-out prediction and parameters remain identifiable;
 3. external NatLabRockies electrolyzer model as a structural cross-check, not as measured data.
 
